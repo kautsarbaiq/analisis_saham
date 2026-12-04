@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "validated_engines": {},
   "top_us": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "symbol": "GPN",
-      "score": 74.4,
+      "score": 74.5,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 37.52,
+        "event_drift": 37.6,
         "insider": 0.0,
         "shortvol_level": 36.92
       },
@@ -30,11 +30,11 @@
     },
     {
       "symbol": "WDC",
-      "score": 70.2,
+      "score": 69.7,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 38.5,
+        "event_drift": 37.98,
         "insider": 0.0,
         "shortvol_level": 31.67
       },
@@ -55,12 +55,25 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "MRVL",
-      "score": 68.0,
+      "symbol": "CVS",
+      "score": 67.8,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 32.94,
+        "event_drift": 23.32,
+        "insider": 0.0,
+        "shortvol_level": 44.52
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "MRVL",
+      "score": 67.5,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 32.42,
         "insider": 0.0,
         "shortvol_level": 35.11
       },
@@ -68,14 +81,14 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "CVS",
-      "score": 67.8,
+      "symbol": "WMB",
+      "score": 67.2,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.28,
+        "event_drift": 24.78,
         "insider": 0.0,
-        "shortvol_level": 44.52
+        "shortvol_level": 42.41
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -107,14 +120,14 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "NOW",
-      "score": 66.1,
+      "symbol": "FTNT",
+      "score": 66.5,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.72,
+        "event_drift": 39.64,
         "insider": 0.0,
-        "shortvol_level": 41.41
+        "shortvol_level": 26.84
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -125,7 +138,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 36.06,
+        "event_drift": 36.05,
         "insider": 0.0,
         "shortvol_level": 29.78
       },
@@ -134,11 +147,11 @@
     },
     {
       "symbol": "PANW",
-      "score": 65.5,
+      "score": 65.4,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 45.45,
+        "event_drift": 45.33,
         "insider": 0.0,
         "shortvol_level": 20.04
       },
@@ -151,7 +164,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 40.09,
+        "event_drift": 40.06,
         "insider": 0.0,
         "shortvol_level": 25.11
       },
@@ -172,25 +185,12 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "WMB",
-      "score": 64.4,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 22.01,
-        "insider": 0.0,
-        "shortvol_level": 42.41
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
       "symbol": "APTV",
       "score": 64.3,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.15,
+        "event_drift": 24.14,
         "insider": 0.0,
         "shortvol_level": 40.17
       },
@@ -203,7 +203,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.15,
+        "event_drift": 24.14,
         "insider": 0.0,
         "shortvol_level": 40.15
       },
@@ -229,7 +229,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.15,
+        "event_drift": 24.14,
         "insider": 0.0,
         "shortvol_level": 39.97
       },
@@ -238,11 +238,11 @@
     },
     {
       "symbol": "COF",
-      "score": 63.6,
+      "score": 63.7,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.95,
+        "event_drift": 24.04,
         "insider": 0.0,
         "shortvol_level": 39.65
       },
@@ -255,7 +255,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 26.82,
+        "event_drift": 26.86,
         "insider": 0.0,
         "shortvol_level": 36.47
       },
@@ -264,11 +264,11 @@
     },
     {
       "symbol": "JCI",
-      "score": 62.9,
+      "score": 63.0,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 26.78,
+        "event_drift": 26.82,
         "insider": 0.0,
         "shortvol_level": 36.14
       },
@@ -277,11 +277,11 @@
     },
     {
       "symbol": "MRK",
-      "score": 62.9,
+      "score": 63.0,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 31.16,
+        "event_drift": 31.2,
         "insider": 0.0,
         "shortvol_level": 31.75
       },
@@ -290,39 +290,13 @@
     },
     {
       "symbol": "CSGP",
-      "score": 62.5,
+      "score": 62.6,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.76,
+        "event_drift": 24.8,
         "insider": 0.0,
         "shortvol_level": 37.77
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
-      "symbol": "IBM",
-      "score": 62.4,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 35.22,
-        "insider": 0.0,
-        "shortvol_level": 27.15
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
-      "symbol": "COO",
-      "score": 62.3,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 22.03,
-        "insider": 0.0,
-        "shortvol_level": 40.27
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -333,7 +307,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.19,
+        "event_drift": 24.23,
         "insider": 0.0,
         "shortvol_level": 38.11
       },
@@ -341,12 +315,25 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "EW",
-      "score": 62.0,
+      "symbol": "NOW",
+      "score": 62.1,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.28,
+        "event_drift": 20.73,
+        "insider": 0.0,
+        "shortvol_level": 41.41
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "EW",
+      "score": 62.1,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 23.32,
         "insider": 0.0,
         "shortvol_level": 38.75
       },
@@ -359,9 +346,22 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.15,
+        "event_drift": 24.14,
         "insider": 0.0,
         "shortvol_level": 37.88
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "IBM",
+      "score": 62.0,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 34.85,
+        "insider": 0.0,
+        "shortvol_level": 27.15
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -372,7 +372,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.42,
+        "event_drift": 23.46,
         "insider": 0.0,
         "shortvol_level": 38.15
       },
@@ -381,11 +381,11 @@
     },
     {
       "symbol": "XOM",
-      "score": 61.4,
+      "score": 61.3,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.14,
+        "event_drift": 23.0,
         "insider": 0.0,
         "shortvol_level": 38.28
       },
@@ -394,26 +394,13 @@
     },
     {
       "symbol": "ETN",
-      "score": 61.2,
+      "score": 61.3,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.42,
+        "event_drift": 23.46,
         "insider": 0.0,
         "shortvol_level": 37.79
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
-      "symbol": "PTC",
-      "score": 61.1,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 24.72,
-        "insider": 0.0,
-        "shortvol_level": 36.42
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -424,7 +411,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 25.14,
+        "event_drift": 25.18,
         "insider": 0.0,
         "shortvol_level": 35.87
       },
@@ -437,7 +424,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 26.4,
+        "event_drift": 26.38,
         "insider": 0.0,
         "shortvol_level": 34.47
       },
@@ -458,40 +445,27 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "FLEX",
-      "score": 60.7,
+      "symbol": "PTC",
+      "score": 60.6,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.72,
+        "event_drift": 24.2,
         "insider": 0.0,
-        "shortvol_level": 35.94
+        "shortvol_level": 36.42
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
     },
     {
       "symbol": "CME",
-      "score": 60.5,
+      "score": 60.6,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 25.73,
+        "event_drift": 25.81,
         "insider": 0.0,
         "shortvol_level": 34.79
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
-      "symbol": "APH",
-      "score": 60.4,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 24.72,
-        "insider": 0.0,
-        "shortvol_level": 35.68
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -502,7 +476,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.42,
+        "event_drift": 23.46,
         "insider": 0.0,
         "shortvol_level": 36.93
       },
@@ -511,11 +485,11 @@
     },
     {
       "symbol": "BA",
-      "score": 60.1,
+      "score": 60.2,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 23.42,
+        "event_drift": 23.46,
         "insider": 0.0,
         "shortvol_level": 36.69
       },
@@ -523,14 +497,14 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "PM",
-      "score": 59.9,
+      "symbol": "FLEX",
+      "score": 60.1,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 17.55,
+        "event_drift": 24.2,
         "insider": 0.0,
-        "shortvol_level": 42.34
+        "shortvol_level": 35.94
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -541,7 +515,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 20.25,
+        "event_drift": 20.33,
         "insider": 0.0,
         "shortvol_level": 39.61
       },
@@ -549,14 +523,27 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "JBL",
+      "symbol": "APH",
       "score": 59.9,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 30.51,
+        "event_drift": 24.2,
         "insider": 0.0,
-        "shortvol_level": 29.33
+        "shortvol_level": 35.68
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "PM",
+      "score": 59.9,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 17.52,
+        "insider": 0.0,
+        "shortvol_level": 42.34
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -567,22 +554,9 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.63,
+        "event_drift": 24.67,
         "insider": 0.0,
         "shortvol_level": 35.17
-      },
-      "confidence": "normal",
-      "as_of": "2026-12-03"
-    },
-    {
-      "symbol": "CAG",
-      "score": 59.8,
-      "breakdown": {
-        "technical": 0.0,
-        "mean_reversion": 0.0,
-        "event_drift": 27.89,
-        "insider": 0.0,
-        "shortvol_level": 31.91
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
@@ -593,7 +567,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.15,
+        "event_drift": 24.14,
         "insider": 0.0,
         "shortvol_level": 35.59
       },
@@ -619,7 +593,7 @@
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 20.49,
+        "event_drift": 20.57,
         "insider": 0.0,
         "shortvol_level": 39.08
       },
@@ -627,27 +601,53 @@
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "ORCL",
+      "symbol": "CAG",
       "score": 59.5,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 24.72,
+        "event_drift": 27.58,
         "insider": 0.0,
-        "shortvol_level": 34.83
+        "shortvol_level": 31.91
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
     },
     {
-      "symbol": "KEYS",
-      "score": 59.5,
+      "symbol": "BAC",
+      "score": 59.4,
       "breakdown": {
         "technical": 0.0,
         "mean_reversion": 0.0,
-        "event_drift": 31.6,
+        "event_drift": 24.04,
         "insider": 0.0,
-        "shortvol_level": 27.93
+        "shortvol_level": 35.39
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "JBL",
+      "score": 59.3,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 29.99,
+        "insider": 0.0,
+        "shortvol_level": 29.33
+      },
+      "confidence": "normal",
+      "as_of": "2026-12-03"
+    },
+    {
+      "symbol": "CRH",
+      "score": 59.1,
+      "breakdown": {
+        "technical": 0.0,
+        "mean_reversion": 0.0,
+        "event_drift": 25.05,
+        "insider": 0.0,
+        "shortvol_level": 34.1
       },
       "confidence": "normal",
       "as_of": "2026-12-03"
