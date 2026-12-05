@@ -1,33 +1,54 @@
 {
-  "as_of": "2026-12-04 10:25:34+00:00",
+  "as_of": "2026-12-05 02:27:47+00:00",
   "portofolio": {
     "holdings": [],
     "watch": [
-      "CVS",
       "FFIV",
+      "FTNT",
       "GPN",
       "NVDA",
       "WDC"
     ],
     "sektor": [
       "Financials",
-      "Health Care",
       "Information Technology"
     ],
     "peers": [
       "MRVL",
-      "BIIB",
-      "FTNT",
-      "PANW",
       "COF",
-      "MRK",
-      "ABBV",
+      "NOW",
+      "KEYS",
       "CME",
       "C"
     ]
   },
   "status_validasi": "Konteks 'event aktif' & composite = TERUKUR dari harga (engine tervalidasi). Kategori berita & sentimen = heuristik DESKRIPTIF, belum di-backtest \u2014 urutan tampilan, bukan prediksi.",
   "items": [
+    {
+      "id": "3f7effc6fef46986",
+      "symbol": "FTNT",
+      "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen \u2013 Says NET, FTNT Have Strong Product Fit",
+      "url": "https://stocktwits.com/news-articles/markets/equity/encryption-migration-points-to-multi-year-security-upgrade-cycle-says-td-cowen-says-net-ftnt-have-strong-product-fit/cN55vjuR9Ag?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03 16:55 UTC",
+      "event_type": "rating analis",
+      "event_weight": 0.65,
+      "sentiment": 0.802,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 74.9,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.76,
+        "composite": 73.1
+      },
+      "heuristik": {
+        "kategori": "rating analis",
+        "bobot_kategori": 0.65,
+        "sentimen": 0.802,
+        "kebaruan": 0.53
+      }
+    },
     {
       "id": "4943bc4b3ed1ad3d",
       "symbol": "FFIV",
@@ -43,8 +64,8 @@
       "impact": 70.5,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "laba/guidance",
@@ -65,67 +86,67 @@
       "sentiment": 0.34,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 65.3,
+      "impact": 64.2,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
         "bobot_kategori": 0.95,
         "sentimen": 0.34,
-        "kebaruan": 0.84
+        "kebaruan": 0.61
       }
     },
     {
-      "id": "f1f97b6607156f86",
-      "symbol": "BIIB",
-      "title": "Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success",
-      "url": "https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 00:20 UTC",
-      "event_type": "persetujuan produk",
-      "event_weight": 0.75,
-      "sentiment": 0.572,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 62.8,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 4.4,
-        "composite": 67.1
-      },
-      "heuristik": {
-        "kategori": "persetujuan produk",
-        "bobot_kategori": 0.75,
-        "sentimen": 0.572,
-        "kebaruan": 0.86
-      }
-    },
-    {
-      "id": "3f7effc6fef46986",
+      "id": "53e377d0960da0ca",
       "symbol": "FTNT",
-      "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen \u2013 Says NET, FTNT Have Strong Product Fit",
-      "url": "https://stocktwits.com/news-articles/markets/equity/encryption-migration-points-to-multi-year-security-upgrade-cycle-says-td-cowen-says-net-ftnt-have-strong-product-fit/cN55vjuR9Ag?.tsrc=rss",
+      "title": "Fortinet Stocks Jump 10.5% as NSA Flags Costly Hardware Replacement Risk",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-10-5-121118981.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 16:55 UTC",
-      "event_type": "rating analis",
-      "event_weight": 0.65,
-      "sentiment": 0.802,
-      "relevansi": "sesektor",
+      "published": "2026-12-04 12:11 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.361,
+      "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 62.0,
+      "impact": 63.1,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 1.94,
-        "composite": 66.5
+        "vol_ratio": 1.76,
+        "composite": 73.1
       },
       "heuristik": {
-        "kategori": "rating analis",
-        "bobot_kategori": 0.65,
-        "sentimen": 0.802,
-        "kebaruan": 0.76
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.361,
+        "kebaruan": 0.8
+      }
+    },
+    {
+      "id": "fa3d14a01b6bebd3",
+      "symbol": "FTNT",
+      "title": "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
+      "url": "https://247wallst.com/investing/2026/12/04/forget-palo-alto-networks-why-fortinet-could-be-the-smarter-cybersecurity-buy/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 13:47 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.273,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 62.3,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.76,
+        "composite": 73.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.273,
+        "kebaruan": 0.82
       }
     },
     {
@@ -143,8 +164,8 @@
       "impact": 62.0,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "umum",
@@ -154,28 +175,178 @@
       }
     },
     {
-      "id": "bb0ac47a44a29720",
-      "symbol": "FFIV",
-      "title": "F5 (FFIV) Stock May Be 10% Undervalued As AI Security Demand Builds",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-stock-may-10-161054989.html?.tsrc=rss",
+      "id": "8c25a52efeb5d0ee",
+      "symbol": "FTNT",
+      "title": "Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen",
+      "url": "https://www.marketbeat.com/instant-alerts/event-fortinet-sees-ai-security-demand-grow-as-supply-lead-times-lengthen-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-11-11 16:10 UTC",
+      "published": "2026-12-04 07:12 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.226,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 57.8,
+      "impact": 61.4,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 1.76,
+        "composite": 73.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.226,
-        "kebaruan": 0.0
+        "kebaruan": 0.73
+      }
+    },
+    {
+      "id": "bd9a16a1c840c7b0",
+      "symbol": "FTNT",
+      "title": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027",
+      "url": "https://finance.yahoo.com/m/ed0b6655-92d0-32ba-95e9-abd5e20a6827/the-case-for-cybersecurity.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 22:04 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 60.2,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.76,
+        "composite": 73.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.93
+      }
+    },
+    {
+      "id": "b83c5a0d1d9212b2",
+      "symbol": "FFIV",
+      "title": "Why Is F5 (FFIV) Stock Going Up?",
+      "url": "https://www.trefis.com/stock/ffiv/articles/631458/why-is-f5-ffiv-stock-going-up/2026-12-04?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 13:42 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 59.6,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 2.3,
+        "composite": 68.3
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.82
+      }
+    },
+    {
+      "id": "b408a6902eb272d4",
+      "symbol": "FFIV",
+      "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-soars-18-1-094400211.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 09:44 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 59.3,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 2.3,
+        "composite": 68.3
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.76
+      }
+    },
+    {
+      "id": "9b424223fb3bcd64",
+      "symbol": "FTNT",
+      "title": "Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-looks-fully-071625809.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 07:16 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 59.1,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.76,
+        "composite": 73.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.73
+      }
+    },
+    {
+      "id": "377d4452730f85f8",
+      "symbol": "NVDA",
+      "title": "Nvidia Says No Issues In Older Earnings Reports, Yet \u2018Material Weaknesses\u2019 Hold Up Q3 Filing",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-says-no-issues-in-older-earnings-reports-yet-material-weaknesses-hold-up-q3-filing/cN5JmqOR9sV?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 00:37 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": -0.296,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 58.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": -0.296,
+        "kebaruan": 0.97
+      }
+    },
+    {
+      "id": "ed9a417156b4d8d1",
+      "symbol": "NVDA",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 01:29 UTC",
+      "event_type": "regulasi/hukum",
+      "event_weight": 0.8,
+      "sentiment": -0.477,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 57.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
+      },
+      "heuristik": {
+        "kategori": "regulasi/hukum",
+        "bobot_kategori": 0.8,
+        "sentimen": -0.477,
+        "kebaruan": 0.98
       }
     },
     {
@@ -193,8 +364,8 @@
       "impact": 55.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
@@ -204,53 +375,28 @@
       }
     },
     {
-      "id": "275788b51e92fe0e",
-      "symbol": "BIIB",
-      "title": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
-      "url": "https://www.marketbeat.com/instant-alerts/event-biogen-sees-path-to-lupus-drug-filing-after-phase-3-skin-disease-win-sle-setback-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "id": "a4cfda356bf6ccf2",
+      "symbol": "NVDA",
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-04 06:12 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.586,
-      "relevansi": "sesektor",
+      "published": "2026-12-05 01:34 UTC",
+      "event_type": "regulasi/hukum",
+      "event_weight": 0.8,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 52.1,
+      "impact": 52.9,
       "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 4.4,
-        "composite": 67.1
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.586,
-        "kebaruan": 0.94
-      }
-    },
-    {
-      "id": "fa0b12047e3a89f6",
-      "symbol": "BIIB",
-      "title": "Biogen\u2019s Lupus Trial Hits a Snag\u2014Yet the Stock Is Having Its Best Day Since 2022",
-      "url": "https://finance.yahoo.com/m/93a6f972-9b7c-31ad-9ced-24c8ae42dd53/biogen%E2%80%99s-lupus-trial-hits-a.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 18:21 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.637,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 51.7,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 4.4,
-        "composite": 67.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.637,
-        "kebaruan": 0.78
+        "kategori": "regulasi/hukum",
+        "bobot_kategori": 0.8,
+        "sentimen": 0.0,
+        "kebaruan": 0.98
       }
     },
     {
@@ -268,8 +414,8 @@
       "impact": 51.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
@@ -293,8 +439,8 @@
       "impact": 51.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
@@ -315,217 +461,42 @@
       "sentiment": 0.511,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 51.4,
+      "impact": 50.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "rating analis",
         "bobot_kategori": 0.65,
         "sentimen": 0.511,
-        "kebaruan": 0.41
+        "kebaruan": 0.18
       }
     },
     {
-      "id": "8c25a52efeb5d0ee",
+      "id": "841dcae72c9bb4d6",
       "symbol": "FTNT",
-      "title": "Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen",
-      "url": "https://www.marketbeat.com/instant-alerts/event-fortinet-sees-ai-security-demand-grow-as-supply-lead-times-lengthen-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "title": "Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It",
+      "url": "https://www.fool.com/investing/2026/12/04/why-cybersecurity-stocks-surged-thursday-and-why-the-premium-may-be-worth-it/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-04 07:12 UTC",
+      "published": "2026-12-04 15:57 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.226,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 48.5,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 48.0,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 1.94,
-        "composite": 66.5
+        "vol_ratio": 1.76,
+        "composite": 73.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.226,
-        "kebaruan": 0.95
-      }
-    },
-    {
-      "id": "78a60e81e4250ecf",
-      "symbol": "PANW",
-      "title": "Former NSA and CIA Director, Former U.S. Cyber Command Executive Director, and Palo Alto Networks Principal Architect Join Symmatrics Boards",
-      "url": "https://finance.yahoo.com/technology/ai/articles/former-nsa-cia-director-former-195200138.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 19:52 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.296,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 48.4,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 2.2,
-        "composite": 65.4
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.296,
-        "kebaruan": 0.8
-      }
-    },
-    {
-      "id": "ba8bf55c361ab6a7",
-      "symbol": "NVDA",
-      "title": "Robert Kiyosaki Says \u2018Nvidia Is the First AI Major to Fall\u2019 as He Warns a Crash Worse Than 1929 Has Begun",
-      "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 09:52 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.735,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 47.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.735,
-        "kebaruan": 0.99
-      }
-    },
-    {
-      "id": "07261b1aaaeafcf0",
-      "symbol": "CVS",
-      "title": "CVS Health Just Did Something Its Skeptics Said It Couldn\u2019t. Here\u2019s What It Means for the Dividend.",
-      "url": "https://www.fool.com/investing/2026/12/03/cvs-health-just-did-something-its-skeptics-said-it-couldnt-heres-what-it-means-for-the-dividend/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 13:20 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": -0.103,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 47.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": -0.103,
-        "kebaruan": 0.71
-      }
-    },
-    {
-      "id": "569e0b3236258d20",
-      "symbol": "GPN",
-      "title": "What Is Next For Global Payments (GPN) After Elliott Pressure And Authentication Upgrade?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/next-global-payments-gpn-elliott-120827361.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-11-15 12:08 UTC",
-      "event_type": "rating analis",
-      "event_weight": 0.65,
-      "sentiment": -0.296,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 47.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
-      },
-      "heuristik": {
-        "kategori": "rating analis",
-        "bobot_kategori": 0.65,
-        "sentimen": -0.296,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "121ffa820df99f8e",
-      "symbol": "CVS",
-      "title": "CVS Pharmacy(R) Names Grand Prize Winners of First Home Team Heroes Youth Soccer Contest",
-      "url": "https://finance.yahoo.com/media-advertising/articles/cvs-pharmacy-r-names-grand-153000343.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-02 15:30 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.914,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 46.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.914,
-        "kebaruan": 0.4
-      }
-    },
-    {
-      "id": "9b424223fb3bcd64",
-      "symbol": "FTNT",
-      "title": "Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-looks-fully-071625809.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 07:16 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 46.3,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 1.94,
-        "composite": 66.5
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.95
-      }
-    },
-    {
-      "id": "0f1501da5c739999",
-      "symbol": "BIIB",
-      "title": "One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 19%?",
-      "url": "https://finance.yahoo.com/m/ca66c1d1-7451-3391-a085-63231241351f/one-of-biogen%27s-lupus-studies.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 21:10 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 45.6,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 4.4,
-        "composite": 67.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.81
+        "kebaruan": 0.85
       }
     },
     {
@@ -543,8 +514,8 @@
       "impact": 45.3,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "umum",
@@ -554,103 +525,103 @@
       }
     },
     {
-      "id": "55a0cc40248b0db9",
-      "symbol": "PANW",
-      "title": "Cybersecurity stocks surge after warning over AI threats to encryption",
-      "url": "https://www.proactiveinvestors.com/companies/news/1102931/cybersecurity-stocks-surge-after-warning-over-ai-threats-to-encryption-1102931.html?.tsrc=rss",
+      "id": "5a3861dbc4cec796",
+      "symbol": "NOW",
+      "title": "ServiceNow Trades at 19x Forward Earnings, Near Its Lowest Since at Least 2014. Its 5-Year Average Is 51x",
+      "url": "https://www.tikr.com/blog/servicenow-trades-at-19x-forward-earnings-near-its-lowest-since-at-least-2014-its-5-year-average-is-51x?ref=yahoofinance&tlnk=yf-261204-h5jgcgwr&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 17:49 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.637,
-      "relevansi": "sesektor?",
-      "judul_menyebut_emiten": false,
+      "published": "2026-12-04 17:11 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": -0.382,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
       "impact": 44.7,
       "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 2.2,
-        "composite": 65.4
+        "event_aktif": false,
+        "vol_ratio": 1.09,
+        "composite": 62.5
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": -0.382,
+        "kebaruan": 0.87
+      }
+    },
+    {
+      "id": "1cb4a732da4f403c",
+      "symbol": "NVDA",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 02:27 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.402,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 44.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.637,
-        "kebaruan": 0.77
+        "sentimen": 0.402,
+        "kebaruan": 1.0
       }
     },
     {
-      "id": "755a3068dfc192fc",
-      "symbol": "CVS",
-      "title": "Bashas' and CVS Pharmacy\u00ae Announce Prescription Transfer Agreement to Support Continued Care for Arizona Patients",
-      "url": "https://finance.yahoo.com/healthcare/articles/bashas-cvs-pharmacy-announce-prescription-160000945.html?.tsrc=rss",
+      "id": "f3d38fabba2c8413",
+      "symbol": "FTNT",
+      "title": "I Identified 7 Cybersecurity Stocks in September. The NSA Just Changed the Investment Thesis",
+      "url": "https://247wallst.com/investing/2026/12/03/i-identified-7-cybersecurity-stocks-in-september-the-nsa-just-changed-the-investment-thesis/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-01 16:00 UTC",
+      "published": "2026-12-03 22:34 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.844,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 44.5,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.76,
+        "composite": 73.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.61
+      }
+    },
+    {
+      "id": "810d54669166b0a3",
+      "symbol": "WDC",
+      "title": "Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-attracting-130003644.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 13:00 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.477,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
       "impact": 44.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.844,
-        "kebaruan": 0.08
-      }
-    },
-    {
-      "id": "17085f7a99230131",
-      "symbol": "PANW",
-      "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today",
-      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 21:09 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.527,
-      "relevansi": "sesektor?",
-      "judul_menyebut_emiten": false,
-      "impact": 43.8,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 2.2,
-        "composite": 65.4
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.527,
+        "sentimen": 0.477,
         "kebaruan": 0.81
-      }
-    },
-    {
-      "id": "07b720cb35c0ebc1",
-      "symbol": "CVS",
-      "title": "CVS Health (CVS) Split Plan Puts Its Undervalued Narrative Back In Focus",
-      "url": "https://finance.yahoo.com/healthcare/articles/cvs-health-cvs-split-plan-190815831.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-01 19:08 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 43.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.0,
-        "kebaruan": 0.12
       }
     },
     {
@@ -665,42 +636,17 @@
       "sentiment": 0.0,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 43.4,
+      "impact": 42.3,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.0,
-        "kebaruan": 0.38
-      }
-    },
-    {
-      "id": "91d7480f90ed148f",
-      "symbol": "MRK",
-      "title": "Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne",
-      "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-completes-11-3-211002513.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 21:10 UTC",
-      "event_type": "merger/akuisisi",
-      "event_weight": 0.95,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 41.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.71,
-        "composite": 63.0
-      },
-      "heuristik": {
-        "kategori": "merger/akuisisi",
-        "bobot_kategori": 0.95,
-        "sentimen": 0.0,
-        "kebaruan": 0.81
+        "kebaruan": 0.15
       }
     },
     {
@@ -718,8 +664,8 @@
       "impact": 41.5,
       "terukur": {
         "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
+        "vol_ratio": 2.3,
+        "composite": 68.3
       },
       "heuristik": {
         "kategori": "umum",
@@ -729,78 +675,128 @@
       }
     },
     {
-      "id": "8a4c2fea54c421aa",
-      "symbol": "FFIV",
-      "title": "F5: 3 Key Takeaways for Long-Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/11/17/f5-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "id": "b01c138c68958891",
+      "symbol": "MRVL",
+      "title": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-11-17 18:35 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 41.5,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 3.14,
-        "composite": 69.4
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "693ef1d2a8980a6d",
-      "symbol": "NVDA",
-      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
-      "url": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 09:42 UTC",
+      "published": "2026-12-04 18:28 UTC",
       "event_type": "laba/guidance",
       "event_weight": 0.9,
       "sentiment": 0.0,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 41.4,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 40.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
+        "vol_ratio": 0.93,
+        "composite": 67.5
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.0,
-        "kebaruan": 0.99
+        "kebaruan": 0.88
       }
     },
     {
-      "id": "dc14d90532483cc8",
-      "symbol": "CVS",
-      "title": "CVS Health and the Washington Spirit Unveil Revitalized Court at Garfield Park in Washington, D.C",
-      "url": "https://finance.yahoo.com/healthcare/articles/cvs-health-washington-spirit-unveil-143000955.html?.tsrc=rss",
+      "id": "96f0bf70000baeb4",
+      "symbol": "MRVL",
+      "title": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks",
+      "url": "https://www.tikr.com/blog/marvell-sinks-7-as-openai-revenue-shortfall-report-hits-ai-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cp4pc3mr&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 14:30 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.178,
-      "relevansi": "dipantau",
+      "published": "2026-12-04 15:11 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 40.9,
+      "impact": 40.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
+        "vol_ratio": 0.93,
+        "composite": 67.5
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": 0.0,
+        "kebaruan": 0.84
+      }
+    },
+    {
+      "id": "869dee68d217a828",
+      "symbol": "NVDA",
+      "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 02:15 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.178,
-        "kebaruan": 0.72
+        "sentimen": 0.0,
+        "kebaruan": 0.99
+      }
+    },
+    {
+      "id": "5c588e75ca27883a",
+      "symbol": "NVDA",
+      "title": "NVDA Stock Drops After-Hours: Nvidia\u2019s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-after-hours-nvidia-s-jensen-huang-on-another-capitol-hill-hot-seat-next-week/cN5JZ2ZR9sF?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 00:51 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.97
+      }
+    },
+    {
+      "id": "b147378b234423e4",
+      "symbol": "NVDA",
+      "title": "Nvidia delays quarterly report over Huang\u2019s affair",
+      "url": "https://uk.finance.yahoo.com/news/nvidia-delays-quarterly-report-over-013449566.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 01:34 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.9,
+        "composite": 77.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.98
       }
     },
     {
@@ -815,107 +811,32 @@
       "sentiment": 0.095,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 40.7,
+      "impact": 39.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.095,
-        "kebaruan": 0.84
+        "kebaruan": 0.62
       }
     },
     {
-      "id": "1a38ea54b57c4c6b",
-      "symbol": "NVDA",
-      "title": "Nvidia Stock Drops. It\u2019s More Than Just Huang\u2019s Bruising Trip to Congress.",
-      "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 09:50 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 40.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.99
-      }
-    },
-    {
-      "id": "723e98536bf82d2c",
-      "symbol": "ABBV",
-      "title": "Contract Research and Manufacturing Services (CRAMS) Market Forecast to Grow from $128.8 Billion (2025) to $230.2 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Novartis, AbbVie & Other Key Players",
-      "url": "https://finance.yahoo.com/healthcare/articles/contract-research-manufacturing-services-crams-150200638.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 15:02 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 40.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 62.3
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.0,
-        "kebaruan": 0.73
-      }
-    },
-    {
-      "id": "f1c99550d5b39359",
-      "symbol": "WDC",
-      "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 13:45 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.71
-      }
-    },
-    {
-      "id": "242d5656c23e22cb",
+      "id": "0ed3a7dfca91c44d",
       "symbol": null,
-      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
       "source": "CNBC Markets",
-      "published": "2026-12-04 09:46 UTC",
+      "published": "2026-12-04 13:57 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.226,
+      "sentiment": 0.296,
       "relevansi": "disebut",
       "judul_menyebut_emiten": null,
-      "impact": 38.7,
+      "impact": 38.6,
       "terukur": {
         "event_aktif": false,
         "vol_ratio": null,
@@ -924,58 +845,8 @@
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.226,
-        "kebaruan": 0.99
-      }
-    },
-    {
-      "id": "f3d38fabba2c8413",
-      "symbol": "FTNT",
-      "title": "I Identified 7 Cybersecurity Stocks in September. The NSA Just Changed the Investment Thesis",
-      "url": "https://247wallst.com/investing/2026/12/03/i-identified-7-cybersecurity-stocks-in-september-the-nsa-just-changed-the-investment-thesis/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 22:34 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor?",
-      "judul_menyebut_emiten": false,
-      "impact": 38.7,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 1.94,
-        "composite": 66.5
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.83
-      }
-    },
-    {
-      "id": "94bcc36566a64e26",
-      "symbol": "PANW",
-      "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today\u2019s Market",
-      "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 22:13 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor?",
-      "judul_menyebut_emiten": false,
-      "impact": 38.6,
-      "terukur": {
-        "event_aktif": true,
-        "vol_ratio": 2.2,
-        "composite": 65.4
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.83
+        "sentimen": 0.296,
+        "kebaruan": 0.82
       }
     },
     {
@@ -993,8 +864,8 @@
       "impact": 38.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "umum",
@@ -1004,28 +875,53 @@
       }
     },
     {
-      "id": "9e90859f1ab5c56a",
-      "symbol": "CVS",
-      "title": "What Is CVS Health (CVS) Signaling By Leaving New Hampshire Medicare Advantage?",
-      "url": "https://finance.yahoo.com/healthcare/articles/cvs-health-cvs-signaling-leaving-180904051.html?.tsrc=rss",
+      "id": "f1c99550d5b39359",
+      "symbol": "WDC",
+      "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-01 18:09 UTC",
+      "published": "2026-12-03 13:45 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.25,
+      "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 38.5,
+      "impact": 37.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.97,
-        "composite": 67.8
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.25,
-        "kebaruan": 0.11
+        "sentimen": 0.0,
+        "kebaruan": 0.49
+      }
+    },
+    {
+      "id": "242d5656c23e22cb",
+      "symbol": null,
+      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC Markets",
+      "published": "2026-12-04 09:46 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.226,
+      "relevansi": "disebut",
+      "judul_menyebut_emiten": null,
+      "impact": 37.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": null,
+        "composite": null
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.226,
+        "kebaruan": 0.76
       }
     },
     {
@@ -1043,64 +939,14 @@
       "impact": 37.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": -0.153,
         "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "19c4382161e52ee9",
-      "symbol": "WDC",
-      "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-02 06:48 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 36.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.28
-      }
-    },
-    {
-      "id": "2e875afdfa0abbe1",
-      "symbol": "WDC",
-      "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand",
-      "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 04:22 UTC",
-      "event_type": "rating analis",
-      "event_weight": 0.65,
-      "sentiment": 0.095,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 35.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
-      },
-      "heuristik": {
-        "kategori": "rating analis",
-        "bobot_kategori": 0.65,
-        "sentimen": 0.095,
-        "kebaruan": 0.91
       }
     },
     {
@@ -1118,8 +964,8 @@
       "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "umum",
@@ -1143,8 +989,8 @@
       "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.57,
-        "composite": 74.5
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "umum",
@@ -1154,28 +1000,78 @@
       }
     },
     {
-      "id": "677cb3b62e178ddc",
-      "symbol": "MRK",
-      "title": "How Many Shares of Johnson & Johnson, Gilead Sciences or Merck Pay $1,000 a Month in Dividends?",
-      "url": "https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-gilead-sciences-or-merck-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-8ccg74gg&.tsrc=rss",
+      "id": "2e875afdfa0abbe1",
+      "symbol": "WDC",
+      "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand",
+      "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 21:20 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.202,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 35.1,
+      "published": "2026-12-04 04:22 UTC",
+      "event_type": "rating analis",
+      "event_weight": 0.65,
+      "sentiment": 0.095,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 34.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.71,
-        "composite": 63.0
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.202,
-        "kebaruan": 0.82
+        "kategori": "rating analis",
+        "bobot_kategori": 0.65,
+        "sentimen": 0.095,
+        "kebaruan": 0.69
+      }
+    },
+    {
+      "id": "94d1c551781227a5",
+      "symbol": "C",
+      "title": "Citigroup (C) Could Be 22% Undervalued Following Strong Services Growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-c-could-22-undervalued-141437628.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 14:14 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.71,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 32.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 59.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.71,
+        "kebaruan": 0.83
+      }
+    },
+    {
+      "id": "d73ee403f516ed99",
+      "symbol": "KEYS",
+      "title": "Keysight Technologies (KEYS) Stock Trades Below Fair Value Following Its 114% Run",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/keysight-technologies-keys-stock-trades-181511092.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 18:15 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.572,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 31.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.53,
+        "composite": 60.7
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.572,
+        "kebaruan": 0.88
       }
     },
     {
@@ -1190,192 +1086,217 @@
       "sentiment": 0.727,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 32.5,
+      "impact": 31.4,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.81,
-        "composite": 60.6
+        "vol_ratio": 0.87,
+        "composite": 60.4
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.727,
-        "kebaruan": 0.75
+        "kebaruan": 0.52
       }
     },
     {
-      "id": "efcce2b34a1d6334",
-      "symbol": "ABBV",
-      "title": "Oral Solid Dosage Pharmaceutical Formulation - Global Strategic Business Report 2026: Capitalize on $174M Growth by 2032 as AbbVie, Catalent, Lonza and Pfizer Accelerate Innovation",
-      "url": "https://finance.yahoo.com/healthcare/articles/oral-solid-dosage-pharmaceutical-formulation-150300906.html?.tsrc=rss",
+      "id": "f3928d02c9513a94",
+      "symbol": "NOW",
+      "title": "ServiceNow (NOW) Positioned to Benefit from AI Adoption",
+      "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-positioned-benefit-ai-151000840.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 15:03 UTC",
+      "published": "2026-12-04 15:10 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.7,
+      "sentiment": 0.459,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 32.1,
+      "impact": 30.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 62.3
+        "vol_ratio": 1.09,
+        "composite": 62.5
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.7,
-        "kebaruan": 0.73
+        "sentimen": 0.459,
+        "kebaruan": 0.84
       }
     },
     {
-      "id": "72c37a59df25a3e5",
-      "symbol": "NVDA",
-      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-      "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
+      "id": "060cd608059a7c9e",
+      "symbol": "NOW",
+      "title": "What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-servicenow-now-gain-real-021432322.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-04 10:17 UTC",
+      "published": "2026-12-04 02:14 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.477,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 31.3,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.477,
-        "kebaruan": 1.0
-      }
-    },
-    {
-      "id": "6cd55d1e2da444e1",
-      "symbol": "NVDA",
-      "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
-      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04 09:26 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.459,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 31.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.459,
-        "kebaruan": 0.98
-      }
-    },
-    {
-      "id": "8c49d961675993b8",
-      "symbol": "MRVL",
-      "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-      "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rebound-but-investors-still-doubt-the-lumentum-math?ref=yahoofinance&tlnk=yf-261203-wjxwvw33&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 21:12 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.502,
+      "sentiment": 0.527,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 30.6,
+      "impact": 30.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 1.08,
-        "composite": 67.5
+        "vol_ratio": 1.09,
+        "composite": 62.5
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.502,
-        "kebaruan": 0.81
+        "sentimen": 0.527,
+        "kebaruan": 0.66
       }
     },
     {
-      "id": "ab69f15ad4b12a60",
-      "symbol": "MRK",
-      "title": "Merck's $30 Billion-Plus Franchise Is Under Threat. Here's What Investors Need to Know",
-      "url": "https://www.fool.com/investing/2026/12/03/merck-s-usd30-billion-plus-franchise-is-under-threat-here-s-what-investors-need-to-know/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 17:46 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.527,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 30.6,
+      "id": "718205587d71711a",
+      "symbol": null,
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "source": "CNBC Markets",
+      "published": "2026-12-04 15:52 UTC",
+      "event_type": "makro/suku bunga",
+      "event_weight": 0.55,
+      "sentiment": -0.586,
+      "relevansi": "pasar",
+      "judul_menyebut_emiten": null,
+      "impact": 29.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.71,
-        "composite": 63.0
+        "vol_ratio": null,
+        "composite": null
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.527,
-        "kebaruan": 0.77
+        "kategori": "makro/suku bunga",
+        "bobot_kategori": 0.55,
+        "sentimen": -0.586,
+        "kebaruan": 0.85
       }
     },
     {
-      "id": "a7a12839a7d98aa4",
+      "id": "edc909362820991e",
       "symbol": "NVDA",
-      "title": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
+      "title": "The $25,000 Social Security Income Limit That Could Cost You",
+      "url": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-04 09:42 UTC",
+      "published": "2026-12-05 01:49 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.34,
+      "sentiment": 0.34,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
       "impact": 29.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
+        "vol_ratio": 0.9,
+        "composite": 77.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.34,
+        "sentimen": 0.34,
         "kebaruan": 0.99
       }
     },
     {
-      "id": "eb7d1058a79725a1",
-      "symbol": "NVDA",
-      "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
-      "url": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
+      "id": "39d7def1c53678c7",
+      "symbol": "CME",
+      "title": "Weak November jobs report reverses strong gains in October",
+      "url": "https://www.cnn.com/2026/12/04/business/video/jobs-report-u-s-economy-bachaud-live-120404pseg1-cnni-business-fast?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-04 10:10 UTC",
+      "published": "2026-12-04 22:57 UTC",
+      "event_type": "makro/suku bunga",
+      "event_weight": 0.55,
+      "sentiment": 0.421,
+      "relevansi": "sesektor?",
+      "judul_menyebut_emiten": false,
+      "impact": 29.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.87,
+        "composite": 60.4
+      },
+      "heuristik": {
+        "kategori": "makro/suku bunga",
+        "bobot_kategori": 0.55,
+        "sentimen": 0.421,
+        "kebaruan": 0.95
+      }
+    },
+    {
+      "id": "65b863b2dccae513",
+      "symbol": "GPN",
+      "title": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-micron-palo-205600861.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 20:56 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.202,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 28.5,
+      "impact": 28.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.7,
-        "composite": 77.3
+        "vol_ratio": 0.36,
+        "composite": 70.8
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.202,
-        "kebaruan": 0.99
+        "kebaruan": 0.92
+      }
+    },
+    {
+      "id": "f47dd645f3474dbd",
+      "symbol": "NOW",
+      "title": "ServiceNow (NOW) Stock Dips While Market Gains: Key Facts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-dips-while-214503970.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03 21:45 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.34,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 27.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.09,
+        "composite": 62.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.34,
+        "kebaruan": 0.6
+      }
+    },
+    {
+      "id": "6bd86737fbeb404b",
+      "symbol": "MRVL",
+      "title": "Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June",
+      "url": "https://www.tikr.com/blog/marvell-turned-1000-into-11516-in-10-years-even-after-falling-49-since-june?ref=yahoofinance&tlnk=yf-261204-m6p26527&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 17:17 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.153,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 27.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.93,
+        "composite": 67.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.153,
+        "kebaruan": 0.87
       }
     },
     {
@@ -1390,92 +1311,17 @@
       "sentiment": -0.361,
       "relevansi": "sesektor?",
       "judul_menyebut_emiten": false,
-      "impact": 28.4,
+      "impact": 27.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.81,
-        "composite": 60.6
+        "vol_ratio": 0.87,
+        "composite": 60.4
       },
       "heuristik": {
         "kategori": "makro/suku bunga",
         "bobot_kategori": 0.55,
         "sentimen": -0.361,
-        "kebaruan": 0.81
-      }
-    },
-    {
-      "id": "f80926583ee2edf8",
-      "symbol": "MRVL",
-      "title": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
-      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-makes-buy-case-222802549.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 22:28 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.25,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 28.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 1.08,
-        "composite": 67.5
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.25,
-        "kebaruan": 0.83
-      }
-    },
-    {
-      "id": "b67a5687f146fdc7",
-      "symbol": "MRVL",
-      "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03 21:26 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 27.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 1.08,
-        "composite": 67.5
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.202,
-        "kebaruan": 0.82
-      }
-    },
-    {
-      "id": "c691a362797f023f",
-      "symbol": null,
-      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "source": "CNBC Markets",
-      "published": "2026-12-04 06:03 UTC",
-      "event_type": "makro/suku bunga",
-      "event_weight": 0.55,
-      "sentiment": -0.273,
-      "relevansi": "pasar",
-      "judul_menyebut_emiten": null,
-      "impact": 27.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": null,
-        "composite": null
-      },
-      "heuristik": {
-        "kategori": "makro/suku bunga",
-        "bobot_kategori": 0.55,
-        "sentimen": -0.273,
-        "kebaruan": 0.94
+        "kebaruan": 0.58
       }
     },
     {
@@ -1493,14 +1339,89 @@
       "impact": 27.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.77,
-        "composite": 63.7
+        "vol_ratio": 0.74,
+        "composite": 63.3
       },
       "heuristik": {
         "kategori": "regulasi/hukum",
         "bobot_kategori": 0.8,
         "sentimen": 0.0,
         "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "05e4cb1775f4a180",
+      "symbol": "MRVL",
+      "title": "Is Marvell's Lumentum Deal Worth Its Risks?",
+      "url": "https://www.trefis.com/stock/mrvl/articles/631426/is-marvell-s-lumentum-deal-worth-its-risks/2026-12-04?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 15:21 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.052,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 26.2,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.93,
+        "composite": 67.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.052,
+        "kebaruan": 0.84
+      }
+    },
+    {
+      "id": "11b047013ebdd46d",
+      "symbol": "WDC",
+      "title": "Does SanDisk Stock's Big Year Change Anything?",
+      "url": "https://www.trefis.com/stock/sndk/articles/631364/does-sandisk-stock-s-big-year-change-anything/2026-12-04?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 20:07 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 26.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.72,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.91
+      }
+    },
+    {
+      "id": "c691a362797f023f",
+      "symbol": null,
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "source": "CNBC Markets",
+      "published": "2026-12-04 06:03 UTC",
+      "event_type": "makro/suku bunga",
+      "event_weight": 0.55,
+      "sentiment": -0.273,
+      "relevansi": "pasar",
+      "judul_menyebut_emiten": null,
+      "impact": 26.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": null,
+        "composite": null
+      },
+      "heuristik": {
+        "kategori": "makro/suku bunga",
+        "bobot_kategori": 0.55,
+        "sentimen": -0.273,
+        "kebaruan": 0.71
       }
     },
     {
@@ -1515,17 +1436,92 @@
       "sentiment": -0.273,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 27.0,
+      "impact": 25.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.61,
-        "composite": 69.7
+        "vol_ratio": 0.72,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": -0.273,
-        "kebaruan": 0.55
+        "kebaruan": 0.32
+      }
+    },
+    {
+      "id": "76ae0ffc8aacd408",
+      "symbol": "C",
+      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+      "url": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05 01:03 UTC",
+      "event_type": "makro/suku bunga",
+      "event_weight": 0.55,
+      "sentiment": 0.0,
+      "relevansi": "sesektor?",
+      "judul_menyebut_emiten": false,
+      "impact": 25.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 59.9
+      },
+      "heuristik": {
+        "kategori": "makro/suku bunga",
+        "bobot_kategori": 0.55,
+        "sentimen": 0.0,
+        "kebaruan": 0.98
+      }
+    },
+    {
+      "id": "cf020436ee9b14b5",
+      "symbol": "COF",
+      "title": "Berkshire Hathaway, Dan Loeb and 2 Other Famous Investors Own Capital One Financial. Here\u2019s Who Bought and Sold Recently",
+      "url": "https://www.tikr.com/blog/berkshire-hathaway-dan-loeb-and-2-other-famous-investors-own-capital-one-financial-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261204-7vc3w5mh&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04 08:54 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 25.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.74,
+        "composite": 63.3
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.75
+      }
+    },
+    {
+      "id": "75007c0374b71777",
+      "symbol": "WDC",
+      "title": "Is Seagate Stock At Risk After A Record Margin?",
+      "url": "https://www.trefis.com/stock/stx/articles/630565/is-seagate-stock-at-risk-after-a-record-margin/2026-12-02?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02 18:21 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.273,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 25.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.72,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.273,
+        "kebaruan": 0.22
       }
     }
   ]
