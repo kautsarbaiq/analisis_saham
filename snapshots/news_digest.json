@@ -1,202 +1,506 @@
 {
-  "as_of": "2026-12-16 07:44:36+00:00",
+  "as_of": "2026-12-17 01:37:00+00:00",
   "portofolio": {
     "holdings": [],
     "watch": [
       "AVGO",
       "CRWD",
       "FFIV",
-      "SNPS",
+      "PCG",
       "UAL"
     ],
     "sektor": [
       "Industrials",
-      "Information Technology"
+      "Information Technology",
+      "Utilities"
     ],
     "peers": [
+      "SNPS",
       "FTNT",
-      "APH",
       "VLTO",
       "ETN",
+      "D",
       "PANW",
-      "JCI"
+      "ETR",
+      "JCI",
+      "FE"
     ]
   },
   "status_validasi": "Konteks 'event aktif' & composite = TERUKUR dari harga (engine tervalidasi). Kategori berita & sentimen = heuristik DESKRIPTIF, belum di-backtest \u2014 urutan tampilan, bukan prediksi.",
   "items": [
     {
-      "id": "3b54229598d38873",
-      "symbol": "AVGO",
-      "title": "Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-could-43-undervalued-180923575.html?.tsrc=rss",
+      "id": "d181eea4a5d48ef3",
+      "symbol": "PCG",
+      "title": "Is PG&E (PCG) Below Fair Value After Its Undergrounding Progress?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-pcg-below-fair-160754325.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 18:09 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.318,
+      "published": "2026-12-16 16:07 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.758,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 57.6,
+      "impact": 67.4,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.758,
+        "kebaruan": 0.87
+      }
+    },
+    {
+      "id": "8c8e7a0146a2c4db",
+      "symbol": "PCG",
+      "title": "Is PG&E (PCG) Undervalued After Completing 400 Miles Of Underground Power Lines?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-pcg-undervalued-completing-171234784.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 17:12 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 59.9,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.88
+      }
+    },
+    {
+      "id": "2443a5b32e01cbbe",
+      "symbol": "PCG",
+      "title": "Undergrounding Record Could Be A Game Changer For PG&E (PCG)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/undergrounding-record-could-game-changer-080917395.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 08:09 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 59.3,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.76
+      }
+    },
+    {
+      "id": "4f725f1aa6ef5cce",
+      "symbol": "AVGO",
+      "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+      "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 22:35 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 55.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
-        "sentimen": 0.318,
-        "kebaruan": 0.79
+        "sentimen": 0.0,
+        "kebaruan": 0.96
       }
     },
     {
-      "id": "f40f92191eb712ac",
+      "id": "918dd9ea66c61e46",
       "symbol": "AVGO",
-      "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp?.tsrc=rss",
+      "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+      "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-16 07:44 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": -0.026,
+      "published": "2026-12-16 20:57 UTC",
+      "event_type": "manajemen",
+      "event_weight": 0.6,
+      "sentiment": 0.612,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 55.6,
+      "impact": 53.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": -0.026,
-        "kebaruan": 0.98
+        "kategori": "manajemen",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.612,
+        "kebaruan": 0.93
       }
     },
     {
-      "id": "21655f2a723da887",
-      "symbol": "CRWD",
-      "title": "Is CrowdStrike Holdings (CRWD) Priced For Perfection After AI Security Wins?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-priced-perfection-181329464.html?.tsrc=rss",
+      "id": "f112706198c7e917",
+      "symbol": "PCG",
+      "title": "PG&E Buries Record 400 Miles of Power Lines to Cut Wildfire Risk",
+      "url": "https://finance.yahoo.com/energy/articles/pg-e-buries-record-400-042000514.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 18:13 UTC",
+      "published": "2026-12-16 04:20 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.494,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 50.0,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.494,
+        "kebaruan": 0.7
+      }
+    },
+    {
+      "id": "6a618f94ab601970",
+      "symbol": "PCG",
+      "title": "Applications Open for $2.5 Million XPRIZE Wildfire Impact Pilot Program to Support Field Testing of Emerging Technologies",
+      "url": "https://finance.yahoo.com/technology/ai/articles/applications-open-2-5-million-170000998.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 17:00 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.402,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 49.9,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.402,
+        "kebaruan": 0.88
+      }
+    },
+    {
+      "id": "6d9bc1b7048c6397",
+      "symbol": "CRWD",
+      "title": "Palo Alto Networks vs. CrowdStrike: which has the stronger AI moat",
+      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-vs-crowdstrike-132041197.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 13:20 UTC",
       "event_type": "suplai/operasional",
       "event_weight": 0.5,
-      "sentiment": 0.869,
+      "sentiment": 0.382,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 51.5,
+      "impact": 48.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
+        "vol_ratio": 0.63,
+        "composite": 69.1
       },
       "heuristik": {
         "kategori": "suplai/operasional",
         "bobot_kategori": 0.5,
-        "sentimen": 0.869,
-        "kebaruan": 0.46
+        "sentimen": 0.382,
+        "kebaruan": 0.83
       }
     },
     {
-      "id": "393c8e3a7ef87a51",
-      "symbol": "CRWD",
-      "title": "Palo Alto Networks vs. CrowdStrike: Which Cybersecurity Stock Is the Better Buy for 2027?",
-      "url": "https://www.fool.com/investing/2026/12/14/palo-alto-networks-vs-crowdstrike-which-cybersecurity-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "id": "624e607e70316624",
+      "symbol": "UAL",
+      "title": "United Airlines (UAL) Stock Sinks As Market Gains: What You Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-stock-sinks-220004975.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 19:25 UTC",
-      "event_type": "suplai/operasional",
-      "event_weight": 0.5,
-      "sentiment": 0.44,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 47.3,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
-      },
-      "heuristik": {
-        "kategori": "suplai/operasional",
-        "bobot_kategori": 0.5,
-        "sentimen": 0.44,
-        "kebaruan": 0.47
-      }
-    },
-    {
-      "id": "7412edef56491477",
-      "symbol": "CRWD",
-      "title": "Michael Burry Is Shorting CrowdStrike. How to Play CRWD Stock From Here.",
-      "url": "https://www.barchart.com/story/news/9277173/michael-burry-is-shorting-crowdstrike-how-to-play-crwd-stock-from-here?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 18:11 UTC",
-      "event_type": "suplai/operasional",
-      "event_weight": 0.5,
-      "sentiment": 0.34,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 46.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
-      },
-      "heuristik": {
-        "kategori": "suplai/operasional",
-        "bobot_kategori": 0.5,
-        "sentimen": 0.34,
-        "kebaruan": 0.45
-      }
-    },
-    {
-      "id": "8f45f3c767e91a32",
-      "symbol": "AVGO",
-      "title": "Broadcom Just Jumped And Might Be The Market\u2019s Best Buy",
-      "url": "https://247wallst.com/videos/broadcom-just-jumped-and-might-be-the-markets-best-buy/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 18:12 UTC",
+      "published": "2026-12-16 22:00 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.637,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 45.8,
+      "impact": 46.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.637,
-        "kebaruan": 0.79
+        "kebaruan": 0.95
       }
     },
     {
-      "id": "42de53ed83e62b53",
-      "symbol": "CRWD",
-      "title": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-      "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html?.tsrc=rss",
+      "id": "2242bd78891fa6ec",
+      "symbol": "PCG",
+      "title": "Consumer Watchdog: CPUC Holds Vote on Kincade and Dixie Fires in Face of Widespread Opposition",
+      "url": "https://finance.yahoo.com/economy/policy/articles/consumer-watchdog-cpuc-holds-vote-225900851.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 22:43 UTC",
-      "event_type": "manajemen",
-      "event_weight": 0.6,
+      "published": "2026-12-16 22:59 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
       "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 46.3,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.96
+      }
+    },
+    {
+      "id": "ec6d33d265e40b90",
+      "symbol": "PCG",
+      "title": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
+      "url": "https://finance.yahoo.com/economy/policy/articles/growing-coalition-opposes-cpuc-attempt-213500376.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 21:35 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.178,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 46.3,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.178,
+        "kebaruan": 0.61
+      }
+    },
+    {
+      "id": "d6e865261b616c8b",
+      "symbol": "AVGO",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17 00:34 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.527,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 45.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.0,
+        "composite": 74.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.527,
+        "kebaruan": 0.98
+      }
+    },
+    {
+      "id": "181d2772550cac27",
+      "symbol": "AVGO",
+      "title": "UBS has strong words for Broadcom stock market investors",
+      "url": "https://www.thestreet.com/investing/stocks/ubs-has-strong-words-for-broadcom-stock-market-investors?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17 01:37 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.511,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
       "impact": 45.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
-        "kategori": "manajemen",
-        "bobot_kategori": 0.6,
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.511,
+        "kebaruan": 1.0
+      }
+    },
+    {
+      "id": "572db13e34864d95",
+      "symbol": "CRWD",
+      "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d",
+      "url": "https://www.tikr.com/blog/zscaler-sinks-10-in-a-week-as-michael-burry-warns-crowdstrikes-model-is-vulnerable-as-ai-iterates?ref=yahoofinance&tlnk=yf-261216-qcfw4fvh&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 11:30 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": -0.103,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 45.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 69.1
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
+        "sentimen": -0.103,
+        "kebaruan": 0.8
+      }
+    },
+    {
+      "id": "725b351aa00b32f8",
+      "symbol": "CRWD",
+      "title": "Brokers Suggest Investing in CrowdStrike (CRWD): Read This Before Placing a Bet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-crowdstrike-crwd-194742912.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 19:47 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 45.1,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 69.1
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
         "sentimen": 0.0,
-        "kebaruan": 0.52
+        "kebaruan": 0.92
+      }
+    },
+    {
+      "id": "e962f66b70d2983a",
+      "symbol": "CRWD",
+      "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
+      "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 17:13 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 44.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 69.1
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
+        "sentimen": 0.0,
+        "kebaruan": 0.88
+      }
+    },
+    {
+      "id": "b54e6463dd3f9f3e",
+      "symbol": "CRWD",
+      "title": "CrowdStrike Brings the Falcon Platform to Perplexity Computer",
+      "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-brings-falcon-platform-perplexity-130000617.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 13:00 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 44.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 69.1
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
+        "sentimen": 0.0,
+        "kebaruan": 0.82
+      }
+    },
+    {
+      "id": "459c6e55c5dde21d",
+      "symbol": "ETR",
+      "title": "Entergy (ETR) Pulls Back On Rich Forecasts, Is The Premium Already Priced In?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/entergy-etr-pulls-back-rich-140921256.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 14:09 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.557,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 44.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.24,
+        "composite": 60.4
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": 0.557,
+        "kebaruan": 0.51
+      }
+    },
+    {
+      "id": "d0774cc4b2193bfa",
+      "symbol": "PCG",
+      "title": "PG&E Completes 400 Miles of Undergrounding in 2026, Largest Yearly Total Ever",
+      "url": "https://finance.yahoo.com/energy/articles/pg-e-completes-400-miles-170300754.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 17:03 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 44.2,
+      "terukur": {
+        "event_aktif": true,
+        "vol_ratio": 1.63,
+        "composite": 72.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.55
       }
     },
     {
@@ -211,92 +515,67 @@
       "sentiment": 0.459,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 44.8,
+      "impact": 43.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 60.0
+        "vol_ratio": 0.72,
+        "composite": 60.3
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.459,
-        "kebaruan": 0.74
+        "kebaruan": 0.51
       }
     },
     {
-      "id": "c47765f482142829",
-      "symbol": "ETN",
-      "title": "United States Power Equipment Market Forecast to Grow from $9.41 Billion (2025) to $14.55 Billion by 2034, Profiling Siemens, Schneider Electric, Eaton & 6 Other Key Players",
-      "url": "https://finance.yahoo.com/energy/articles/united-states-power-equipment-market-165900853.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 16:59 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.421,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 44.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 62.9
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.421,
-        "kebaruan": 0.77
-      }
-    },
-    {
-      "id": "ead8ed7c853eaab7",
+      "id": "cdfe654ede324987",
       "symbol": "AVGO",
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-      "url": "https://www.fool.com/investing/2026/12/15/not-nvidia-not-broadcom-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-chip-stock-through-2030-it-would-be-this-one/?.tsrc=rss",
+      "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 18:35 UTC",
+      "published": "2026-12-16 23:24 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.477,
+      "sentiment": 0.318,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 44.2,
+      "impact": 43.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.477,
-        "kebaruan": 0.79
+        "sentimen": 0.318,
+        "kebaruan": 0.97
       }
     },
     {
-      "id": "aa0d80229ce17df6",
+      "id": "c56ae78d0dc29cc3",
       "symbol": "AVGO",
-      "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
-      "url": "https://www.fool.com/investing/2026/12/15/is-broadcom-a-smarter-ai-chip-bet-than-nvidia-right-now/?.tsrc=rss",
+      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+      "url": "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 19:20 UTC",
+      "published": "2026-12-16 22:50 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.459,
+      "sentiment": -0.273,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 44.1,
+      "impact": 43.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.459,
-        "kebaruan": 0.8
+        "sentimen": -0.273,
+        "kebaruan": 0.96
       }
     },
     {
@@ -314,64 +593,14 @@
       "impact": 42.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.09,
+        "composite": 70.3
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.727,
         "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "266eb50605147545",
-      "symbol": "SNPS",
-      "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months",
-      "url": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 15:45 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.34,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 42.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.34,
-        "kebaruan": 0.75
-      }
-    },
-    {
-      "id": "eba2e68ac0ad6d41",
-      "symbol": "SNPS",
-      "title": "Accenture vs. Synopsys: Which Stock Is a Better Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/accenture-vs-synopsys-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 21:35 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.44,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 42.4,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.44,
-        "kebaruan": 0.5
       }
     },
     {
@@ -389,39 +618,14 @@
       "impact": 42.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.09,
+        "composite": 70.3
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.649,
         "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "31ba72f832977f53",
-      "symbol": "UAL",
-      "title": "Why Did United Airlines Stock Jump Friday?",
-      "url": "https://www.trefis.com/stock/ual/articles/634662/why-did-united-airlines-stock-jump-friday/2026-12-14?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 14:20 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.421,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 41.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.421,
-        "kebaruan": 0.4
       }
     },
     {
@@ -439,8 +643,8 @@
       "impact": 41.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "umum",
@@ -450,28 +654,78 @@
       }
     },
     {
-      "id": "838c13a65d04805f",
-      "symbol": "AVGO",
-      "title": "Broadcom Stocks Rise 1.17% as Bernstein Names Chipmaker Its Top Semiconductor Pick",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-rise-1-17-183237094.html?.tsrc=rss",
+      "id": "3919f756b17221fe",
+      "symbol": "FTNT",
+      "title": "Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-might-change-case-191314732.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 18:32 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "dipantau",
+      "published": "2026-12-16 19:13 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 41.5,
+      "impact": 41.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 0.73,
+        "composite": 67.8
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": 0.0,
+        "kebaruan": 0.91
+      }
+    },
+    {
+      "id": "bfb3565db49d1c2a",
+      "symbol": "JCI",
+      "title": "Facility Management Market Forecast to Grow from $69.38 Billion (2026) to $205.36 Billion by 2032, Profiling CBRE Group, Johnson Controls, IBM & Other Key Players",
+      "url": "https://finance.yahoo.com/real-estate/articles/facility-management-market-forecast-grow-155800213.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 15:58 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 40.8,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.72,
+        "composite": 60.3
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": 0.0,
+        "kebaruan": 0.86
+      }
+    },
+    {
+      "id": "31ba72f832977f53",
+      "symbol": "UAL",
+      "title": "Why Did United Airlines Stock Jump Friday?",
+      "url": "https://www.trefis.com/stock/ual/articles/634662/why-did-united-airlines-stock-jump-friday/2026-12-14?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14 14:20 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.421,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.202,
-        "kebaruan": 0.79
+        "sentimen": 0.421,
+        "kebaruan": 0.18
       }
     },
     {
@@ -486,142 +740,42 @@
       "sentiment": 0.421,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 41.5,
+      "impact": 40.4,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.421,
-        "kebaruan": 0.35
+        "kebaruan": 0.13
       }
     },
     {
-      "id": "507256618e5161e9",
+      "id": "e9e5bcc96bdac711",
       "symbol": "AVGO",
-      "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/?.tsrc=rss",
+      "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 22:11 UTC",
+      "published": "2026-12-16 22:33 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 39.7,
+      "impact": 40.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.0,
-        "kebaruan": 0.84
-      }
-    },
-    {
-      "id": "032f613fd3cf142f",
-      "symbol": "AVGO",
-      "title": "Prediction: This Will Be Broadcom's Stock Price at the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/15/prediction-this-will-be-broadcoms-stock-price-at-the-end-of-2027/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 20:25 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 74.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.82
-      }
-    },
-    {
-      "id": "0a339e97739601cd",
-      "symbol": "SNPS",
-      "title": "Synopsys (SNPS) Beat And Unveiled Sentaurus II, Is The Discount Still Justified?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-beat-unveiled-sentaurus-081049394.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12 08:10 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.402,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.402,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "96031645296dcff1",
-      "symbol": "SNPS",
-      "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-showcase-ai-powered-engineering-183100809.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 18:31 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.79
-      }
-    },
-    {
-      "id": "c0e7daa2a206f9c7",
-      "symbol": "SNPS",
-      "title": "\u2018No Such Thing as a Perfect Quarter, but Synopsys Got Close,\u2019 Says 1 Analyst. Why SNPS Stock Could Be the AI Play Investors Are Missing.",
-      "url": "https://www.barchart.com/story/news/9248390/no-such-thing-as-a-perfect-quarter-but-synopsys-got-close-says-1-analyst-why-snps-stock-could-be-the-ai-play-investors-are-missing?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11 19:09 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.392,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.4,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.392,
-        "kebaruan": 0.0
+        "kebaruan": 0.96
       }
     },
     {
@@ -639,8 +793,8 @@
       "impact": 39.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.09,
+        "composite": 70.3
       },
       "heuristik": {
         "kategori": "umum",
@@ -650,53 +804,28 @@
       }
     },
     {
-      "id": "75eec277a2348fc2",
-      "symbol": "SNPS",
-      "title": "This week\u2019s earnings: AI infrastructure wins while consumer and software guidance disappoints",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html?.tsrc=rss",
+      "id": "a69c4f92348162db",
+      "symbol": "D",
+      "title": "Better Dividend Stock: Dominion vs. MGE Energy",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-dominion-vs-mge-energy?ref=yahoofinancedividend&tlnk=yf-261216-354mqj6h&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-11 21:06 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.273,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
+      "published": "2026-12-16 12:51 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.612,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
       "impact": 39.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
+        "vol_ratio": 1.49,
+        "composite": 61.4
       },
       "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.273,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "07b90bcd8a33b29a",
-      "symbol": "CRWD",
-      "title": "CRWD vs. NET: Which Cybersecurity Stock Should You Buy Right Now?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/crwd-vs-net-cybersecurity-stock-131700413.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 13:17 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.72
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.612,
+        "kebaruan": 0.82
       }
     },
     {
@@ -714,8 +843,8 @@
       "impact": 38.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.09,
+        "composite": 70.3
       },
       "heuristik": {
         "kategori": "umum",
@@ -725,28 +854,28 @@
       }
     },
     {
-      "id": "de9a0d8f3cb323ef",
-      "symbol": "UAL",
-      "title": "UAL Offers Exclusive Sapporo Trip With Phil Rosenthal Experience",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ual-offers-exclusive-sapporo-trip-163000611.html?.tsrc=rss",
+      "id": "1a6713d395c2ef35",
+      "symbol": "FE",
+      "title": "FIRSTENERGY CORP. DECLARES COMMON STOCK DIVIDEND OF 46.5 CENTS PER SHARE",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/firstenergy-corp-declares-common-stock-212000515.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 16:30 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.128,
-      "relevansi": "dipantau",
+      "published": "2026-12-16 21:20 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.447,
+      "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 38.9,
+      "impact": 38.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
+        "vol_ratio": 1.08,
+        "composite": 58.1
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.128,
-        "kebaruan": 0.43
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.447,
+        "kebaruan": 0.94
       }
     },
     {
@@ -764,8 +893,8 @@
       "impact": 38.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "laba/guidance",
@@ -775,128 +904,78 @@
       }
     },
     {
-      "id": "a10a47f7821fd811",
+      "id": "de9a0d8f3cb323ef",
       "symbol": "UAL",
-      "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
-      "url": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "title": "UAL Offers Exclusive Sapporo Trip With Phil Rosenthal Experience",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ual-offers-exclusive-sapporo-trip-163000611.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-11 21:32 UTC",
+      "published": "2026-12-14 16:30 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.128,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 36.8,
+      "impact": 37.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.11,
-        "composite": 70.4
+        "vol_ratio": 0.79,
+        "composite": 70.7
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.128,
-        "kebaruan": 0.0
+        "kebaruan": 0.21
       }
     },
     {
-      "id": "f7ae4f063b89c3f4",
-      "symbol": "JCI",
-      "title": "Data Center Cooling Market Forecast to Grow from $19.78 Billion (2026) to $38.83 Billion by 2032, Profiling Schneider Electric, Vertiv, Johnson Controls, STULZ, Rittal & 38 Other Key Players",
-      "url": "https://finance.yahoo.com/technology/articles/data-center-cooling-market-forecast-183600418.html?.tsrc=rss",
+      "id": "9c275cda0365506b",
+      "symbol": "AVGO",
+      "title": "The \u201cSafe\u201d VYM Dividend Fund Retirees Love Has 6% of Its Money in One Chip Stock That\u2019s Already Fallen 27%",
+      "url": "https://247wallst.com/investing/2026/12/16/the-safe-vym-dividend-fund-retirees-love-has-6-of-its-money-in-one-chip-stock-thats-already-fallen-27/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-09 18:36 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 36.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 60.0
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "429ba5bcd5c2287b",
-      "symbol": "APH",
-      "title": "Ethernet Connectors and Transformers Market Forecast 2026-2035 Featuring Analysis of Amphenol, TE Connectivity, Molex, Hirose Electric, JAE, LAPP, Phoenix Contact, Weidmuller, Huber + Suhner",
-      "url": "https://finance.yahoo.com/technology/articles/ethernet-connectors-transformers-market-forecast-150600590.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11 15:06 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 36.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 64.2
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "6c28e5a9ad1a2780",
-      "symbol": "FFIV",
-      "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
-      "url": "https://www.marketbeat.com/instant-alerts/event-f5-sees-quantum-security-driving-faster-upgrades-as-ai-demand-grows-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 06:12 UTC",
-      "event_type": "rating analis",
-      "event_weight": 0.65,
-      "sentiment": 0.226,
+      "published": "2026-12-16 19:58 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.402,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 35.6,
+      "impact": 37.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.0,
+        "composite": 74.1
       },
       "heuristik": {
-        "kategori": "rating analis",
-        "bobot_kategori": 0.65,
-        "sentimen": 0.226,
-        "kebaruan": 0.62
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.402,
+        "kebaruan": 0.92
       }
     },
     {
-      "id": "46fc3ef5e17a7864",
-      "symbol": "SNPS",
-      "title": "Why 2027 Could Be a Breakout Year for Synopsys Stock",
-      "url": "https://www.fool.com/investing/2026/12/13/why-2027-could-breakout-year-for-synopsys-stock/?.tsrc=rss",
+      "id": "46db16f96b336f8e",
+      "symbol": "VLTO",
+      "title": "Veralto Announces Increase in Quarterly Dividend",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/veralto-announces-increase-quarterly-dividend-130000028.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-13 09:01 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
+      "published": "2026-12-16 13:00 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.318,
+      "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 35.5,
+      "impact": 36.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 69.1
+        "vol_ratio": 1.04,
+        "composite": 63.9
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.318,
+        "kebaruan": 0.82
       }
     },
     {
@@ -914,14 +993,89 @@
       "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
+        "vol_ratio": 1.09,
+        "composite": 70.3
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.0,
         "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "529482748da4b1b3",
+      "symbol": "ETR",
+      "title": "Is Entergy (ETR) Priced For Too Much Dividend Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/entergy-etr-priced-too-much-151051291.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 15:10 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.382,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 35.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.24,
+        "composite": 60.4
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.382,
+        "kebaruan": 0.52
+      }
+    },
+    {
+      "id": "6c28e5a9ad1a2780",
+      "symbol": "FFIV",
+      "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
+      "url": "https://www.marketbeat.com/instant-alerts/event-f5-sees-quantum-security-driving-faster-upgrades-as-ai-demand-grows-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 06:12 UTC",
+      "event_type": "rating analis",
+      "event_weight": 0.65,
+      "sentiment": 0.226,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 34.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.09,
+        "composite": 70.3
+      },
+      "heuristik": {
+        "kategori": "rating analis",
+        "bobot_kategori": 0.65,
+        "sentimen": 0.226,
+        "kebaruan": 0.4
+      }
+    },
+    {
+      "id": "a5c23ddca7a395b2",
+      "symbol": "PANW",
+      "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 17:00 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.796,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 33.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 61.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.796,
+        "kebaruan": 0.88
       }
     },
     {
@@ -936,7 +1090,7 @@
       "sentiment": 0.178,
       "relevansi": "pasar",
       "judul_menyebut_emiten": null,
-      "impact": 34.7,
+      "impact": 33.6,
       "terukur": {
         "event_aktif": false,
         "vol_ratio": null,
@@ -946,57 +1100,232 @@
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.178,
-        "kebaruan": 0.89
+        "kebaruan": 0.66
       }
     },
     {
-      "id": "7411812e80435c8e",
-      "symbol": "JCI",
-      "title": "Johnson Controls Announces $9 Billion Share Repurchase Program",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-controls-announces-9-billion-211500522.html?.tsrc=rss",
+      "id": "5c2723f21ab8994b",
+      "symbol": "ETR",
+      "title": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+      "url": "https://finance.yahoo.com/energy/articles/metas-data-center-richland-parish-005000384.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-09 21:15 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.296,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 32.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 60.0
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.296,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "59f4a4eb8d1ac3be",
-      "symbol": "ETN",
-      "title": "Eaton Stock Overvalued: Is it Still Worth Buying for Long-Term Growth?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-stock-overvalued-still-worth-170900576.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 17:09 UTC",
+      "published": "2026-12-17 00:50 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.542,
+      "sentiment": 0.7,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 30.8,
+      "impact": 33.4,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 62.9
+        "vol_ratio": 1.24,
+        "composite": 60.4
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.542,
-        "kebaruan": 0.77
+        "sentimen": 0.7,
+        "kebaruan": 0.99
+      }
+    },
+    {
+      "id": "dc67b12c54e07c60",
+      "symbol": "ETN",
+      "title": "CAT vs. ETN: Which heavy-machinery stock offers the better opportunity",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cat-vs-etn-heavy-machinery-132145557.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 13:21 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.691,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 32.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.25,
+        "composite": 63.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.691,
+        "kebaruan": 0.83
+      }
+    },
+    {
+      "id": "e942301823e5d25f",
+      "symbol": "D",
+      "title": "Do Dominion's Dividends Make Up For A Lagging Stock?",
+      "url": "https://www.trefis.com/stock/d/articles/634558/do-dominion-s-dividends-make-up-for-a-lagging-stock/2026-12-14?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14 14:05 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": -0.273,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 32.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.49,
+        "composite": 61.4
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": -0.273,
+        "kebaruan": 0.17
+      }
+    },
+    {
+      "id": "b3552b6dad91ef9c",
+      "symbol": "FE",
+      "title": "FirstEnergy Urges Families to Keep Electrical Safety in Play This Holiday Season",
+      "url": "https://finance.yahoo.com/energy/articles/firstenergy-urges-families-keep-electrical-140000319.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 14:00 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.809,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 32.1,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.08,
+        "composite": 58.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.809,
+        "kebaruan": 0.5
+      }
+    },
+    {
+      "id": "f05c7feb1bfaad79",
+      "symbol": "D",
+      "title": "Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years",
+      "url": "https://www.tikr.com/blog/dominion-or-watermark-utilities-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261215-4g3jwpff&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15 12:43 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 31.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.49,
+        "composite": 61.4
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.0,
+        "kebaruan": 0.49
+      }
+    },
+    {
+      "id": "66533e28561d21b1",
+      "symbol": "PANW",
+      "title": "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/16/palo-alto-networks-vs-zscaler-one-cybersecurity-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 21:03 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.44,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 30.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 61.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.44,
+        "kebaruan": 0.93
+      }
+    },
+    {
+      "id": "d8e7643efed4abcd",
+      "symbol": "SNPS",
+      "title": "Figma vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/16/figma-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 17:20 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.44,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 30.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.11,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.44,
+        "kebaruan": 0.88
+      }
+    },
+    {
+      "id": "4b0965f4850de841",
+      "symbol": "D",
+      "title": "Dominion or Avista: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+      "url": "https://www.tikr.com/blog/dominion-or-avista-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261214-2fpx6jcm&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14 19:05 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 30.2,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 1.49,
+        "composite": 61.4
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.0,
+        "kebaruan": 0.24
+      }
+    },
+    {
+      "id": "903f59c591e68e99",
+      "symbol": "PANW",
+      "title": "How Rising AI Cyber Threats Will Impact Palo Alto Networks Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rising-ai-cyber-threats-impact-151046887.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 15:10 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.421,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 30.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.63,
+        "composite": 61.2
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.421,
+        "kebaruan": 0.85
       }
     },
     {
@@ -1011,7 +1340,7 @@
       "sentiment": -0.67,
       "relevansi": "pasar",
       "judul_menyebut_emiten": null,
-      "impact": 30.6,
+      "impact": 29.5,
       "terukur": {
         "event_aktif": false,
         "vol_ratio": null,
@@ -1021,32 +1350,32 @@
         "kategori": "manajemen",
         "bobot_kategori": 0.6,
         "sentimen": -0.67,
-        "kebaruan": 0.58
+        "kebaruan": 0.36
       }
     },
     {
-      "id": "490141b1614e22ef",
-      "symbol": "PANW",
-      "title": "What Is Palo Alto Networks (PANW) Seeing In The New Booba Project Threat?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-seeing-130905464.html?.tsrc=rss",
+      "id": "29b465aee5afff4a",
+      "symbol": "FTNT",
+      "title": "Fortinet (FTNT) Just Drew Fresh Attention, So What Is The Market Weighing?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-just-drew-fresh-211102157.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-15 13:09 UTC",
+      "published": "2026-12-16 21:11 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.527,
+      "sentiment": 0.318,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 30.4,
+      "impact": 29.4,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.13,
-        "composite": 61.3
+        "vol_ratio": 0.73,
+        "composite": 67.8
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.527,
-        "kebaruan": 0.72
+        "sentimen": 0.318,
+        "kebaruan": 0.94
       }
     },
     {
@@ -1061,7 +1390,7 @@
       "sentiment": 0.0,
       "relevansi": "pasar",
       "judul_menyebut_emiten": null,
-      "impact": 30.3,
+      "impact": 29.2,
       "terukur": {
         "event_aktif": false,
         "vol_ratio": null,
@@ -1071,32 +1400,7 @@
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.0,
-        "kebaruan": 0.36
-      }
-    },
-    {
-      "id": "577cb4fd6034f6c4",
-      "symbol": "CRWD",
-      "title": "Cloudflare Will Continue To Win For Investors",
-      "url": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 21:25 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.586,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 29.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.586,
-        "kebaruan": 0.5
+        "kebaruan": 0.13
       }
     },
     {
@@ -1111,17 +1415,17 @@
       "sentiment": 0.402,
       "relevansi": "dipantau?",
       "judul_menyebut_emiten": false,
-      "impact": 29.2,
+      "impact": 28.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
+        "vol_ratio": 0.63,
+        "composite": 69.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.402,
-        "kebaruan": 0.73
+        "kebaruan": 0.51
       }
     },
     {
@@ -1136,332 +1440,32 @@
       "sentiment": 0.382,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 29.0,
+      "impact": 27.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 63.6
+        "vol_ratio": 1.04,
+        "composite": 63.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.382,
-        "kebaruan": 0.74
-      }
-    },
-    {
-      "id": "6774f10d49a60a51",
-      "symbol": "VLTO",
-      "title": "Veralto (VLTO) Stock Trades Below Fair Value On Cash Flow Estimates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/veralto-vlto-stock-trades-below-120946809.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29 12:09 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.572,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 27.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 63.6
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.572,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "918b126189e5760d",
-      "symbol": "JCI",
-      "title": "Where Did Johnson Controls Stock's Gains Really Come From?",
-      "url": "https://www.trefis.com/stock/jci/articles/634612/where-did-johnson-controls-stock-s-gains-really-come-from/2026-12-14?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 14:42 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.34,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 26.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 60.0
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.34,
-        "kebaruan": 0.41
-      }
-    },
-    {
-      "id": "96cafc7b8fc311a7",
-      "symbol": "FFIV",
-      "title": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-focus-principal-001654775.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12 00:16 UTC",
-      "event_type": "suplai/operasional",
-      "event_weight": 0.5,
-      "sentiment": 0.0,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 26.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 70.5
-      },
-      "heuristik": {
-        "kategori": "suplai/operasional",
-        "bobot_kategori": 0.5,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "58e82e616065556a",
-      "symbol": "APH",
-      "title": "3 Overlooked AI Infrastructure Stocks That Keep Raising Their Dividends",
-      "url": "https://247wallst.com/investing/2026/12/15/3-overlooked-ai-infrastructure-stocks-that-keep-raising-their-dividends/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 16:47 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": -0.026,
-      "relevansi": "sesektor?",
-      "judul_menyebut_emiten": false,
-      "impact": 26.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 64.2
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": -0.026,
-        "kebaruan": 0.77
-      }
-    },
-    {
-      "id": "5bff7a72b74f78a5",
-      "symbol": "CRWD",
-      "title": "Top Stock Picks for Week of December 14, 2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-picks-week-december-223600506.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14 22:36 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 26.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.16,
-        "composite": 69.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.202,
         "kebaruan": 0.52
       }
     },
     {
-      "id": "c7e3a13d28df2658",
-      "symbol": "APH",
-      "title": "Why Amphenol Stock Tripped on Tuesday",
-      "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16 01:02 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 64.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.88
-      }
-    },
-    {
-      "id": "446d49f849f99da3",
-      "symbol": "FTNT",
-      "title": "Fortinet (FTNT) Advances While Market Declines: Some Information for Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-advances-while-market-215004257.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 21:50 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 68.0
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.84
-      }
-    },
-    {
-      "id": "f3f9afadf46f9141",
-      "symbol": "ETN",
-      "title": "Here's Why Eaton (ETN) Fell More Than Broader Market",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-eaton-etn-fell-215004143.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 21:50 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 62.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.84
-      }
-    },
-    {
-      "id": "bc2dbd4be93c85ea",
-      "symbol": "APH",
-      "title": "APH is Overvalued at 20.38X P/E: Should You Still Buy the Stock?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aph-overvalued-20-38x-p-170500558.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 17:05 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.4,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 64.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.77
-      }
-    },
-    {
-      "id": "a666bc4df68fce5a",
-      "symbol": "PANW",
-      "title": "Is Trending Stock Palo Alto Networks, Inc. (PANW) a Buy Now?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-palo-alto-networks-130008145.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 13:00 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.13,
-        "composite": 61.3
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.72
-      }
-    },
-    {
-      "id": "299d56966cbe4df2",
-      "symbol": "ETN",
-      "title": "What Happens To Eaton Stock If Costs Keep Outrunning Sales?",
-      "url": "https://www.trefis.com/stock/etn/articles/634968/what-happens-to-eaton-stock-if-costs-keep-outrunning-sales/2026-12-15?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 12:42 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 62.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.71
-      }
-    },
-    {
-      "id": "6e936017af221f6a",
-      "symbol": "FTNT",
-      "title": "The Post-Quantum \u2018Y2K\u2019: Why Hardware-First Fortinet Could Outpace Software Rivals",
-      "url": "https://www.barchart.com/story/news/9287885/the-post-quantum-y2k-why-hardware-first-fortinet-could-outpace-software-rivals?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15 12:25 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 25.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 68.0
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.71
-      }
-    },
-    {
-      "id": "0242563d0a326730",
+      "id": "5ff73a46b573d460",
       "symbol": null,
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
       "source": "CNBC Markets",
-      "published": "2026-12-14 13:08 UTC",
+      "published": "2026-12-17 00:01 UTC",
       "event_type": "makro/suku bunga",
       "event_weight": 0.55,
-      "sentiment": -0.296,
+      "sentiment": 0.31,
       "relevansi": "pasar",
       "judul_menyebut_emiten": null,
-      "impact": 24.6,
+      "impact": 27.7,
       "terukur": {
         "event_aktif": false,
         "vol_ratio": null,
@@ -1470,58 +1474,58 @@
       "heuristik": {
         "kategori": "makro/suku bunga",
         "bobot_kategori": 0.55,
-        "sentimen": -0.296,
-        "kebaruan": 0.38
+        "sentimen": 0.31,
+        "kebaruan": 0.98
       }
     },
     {
-      "id": "1b241bb9dceeccd1",
-      "symbol": "VLTO",
-      "title": "VLTO Shares Rise 22.6% in Three Months: Here's What You Should Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/vlto-shares-rise-22-6-144300748.html?.tsrc=rss",
+      "id": "266eb50605147545",
+      "symbol": "SNPS",
+      "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months",
+      "url": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-03 14:43 UTC",
+      "published": "2026-12-15 15:45 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.296,
+      "sentiment": 0.34,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 24.5,
+      "impact": 27.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.07,
-        "composite": 63.6
+        "vol_ratio": 1.11,
+        "composite": 69.0
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.296,
-        "kebaruan": 0.0
+        "sentimen": 0.34,
+        "kebaruan": 0.53
       }
     },
     {
-      "id": "149f7e21c16ab8fd",
+      "id": "ddce113665bcf051",
       "symbol": "FTNT",
-      "title": "Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow",
-      "url": "https://www.marketbeat.com/instant-alerts/event-fortinet-sees-25-billion-industrial-security-opportunity-as-critical-infrastructure-threats-grow-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "title": "Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness",
+      "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-2026-security-awareness-report-140000323.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 22:12 UTC",
+      "published": "2026-12-16 14:00 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.026,
+      "sentiment": 0.153,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 24.3,
+      "impact": 27.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.1,
-        "composite": 68.0
+        "vol_ratio": 0.73,
+        "composite": 67.8
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.026,
-        "kebaruan": 0.51
+        "sentimen": 0.153,
+        "kebaruan": 0.84
       }
     }
   ]
