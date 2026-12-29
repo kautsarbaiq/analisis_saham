@@ -1,33 +1,33 @@
 {
-  "as_of": "2026-12-25 22:30:29+00:00",
+  "as_of": "2026-12-29 03:08:50+00:00",
   "portofolio": {
     "holdings": [],
     "watch": [
-      "C",
+      "CARR",
+      "CCL",
+      "IRM",
       "JBL",
-      "ORCL",
-      "PCG",
-      "UAL"
+      "ORCL"
     ],
     "sektor": [
-      "Financials",
+      "Consumer Discretionary",
       "Industrials",
       "Information Technology",
-      "Utilities"
+      "Real Estate"
     ],
     "peers": [
-      "FICO",
-      "CARR",
-      "ROL",
-      "VST",
       "CSCO",
-      "AVGO",
-      "KKR",
-      "COF",
-      "BAC",
-      "VLTO",
-      "PEG",
-      "NRG"
+      "MCD",
+      "ROL",
+      "FICO",
+      "LDOS",
+      "EXR",
+      "UBER",
+      "FFIV",
+      "INVH",
+      "CCI",
+      "BKNG",
+      "APTV"
     ]
   },
   "status_validasi": "Konteks 'event aktif' & composite = TERUKUR dari harga (engine tervalidasi). Kategori berita & sentimen = heuristik DESKRIPTIF, belum di-backtest \u2014 urutan tampilan, bukan prediksi.",
@@ -44,42 +44,67 @@
       "sentiment": 0.848,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 61.8,
+      "impact": 60.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
         "bobot_kategori": 0.95,
         "sentimen": 0.848,
-        "kebaruan": 0.31
+        "kebaruan": 0.0
       }
     },
     {
-      "id": "cd457684cfc4aaf9",
-      "symbol": "UAL",
-      "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
-      "url": "https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html?.tsrc=rss",
+      "id": "97c1f31007b0c52e",
+      "symbol": "CCL",
+      "title": "RCL vs CCL: debt risk, valuation, and earnings compared",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rcl-vs-ccl-debt-risk-132954090.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 11:00 UTC",
+      "published": "2026-12-28 13:29 UTC",
       "event_type": "laba/guidance",
       "event_weight": 0.9,
-      "sentiment": 0.494,
+      "sentiment": -0.557,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 59.5,
+      "impact": 60.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
+        "vol_ratio": 0.79,
+        "composite": 66.5
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
-        "sentimen": 0.494,
+        "sentimen": -0.557,
         "kebaruan": 0.81
+      }
+    },
+    {
+      "id": "64ce3c44b9b79420",
+      "symbol": "ORCL",
+      "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
+      "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 09:04 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": -0.226,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 56.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": -0.226,
+        "kebaruan": 0.74
       }
     },
     {
@@ -94,36 +119,11 @@
       "sentiment": 0.421,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 57.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.421,
-        "kebaruan": 0.48
-      }
-    },
-    {
-      "id": "106042000411ab77",
-      "symbol": "UAL",
-      "title": "United Airlines (UAL) Just Posted Record Revenue. Can It Outrun Its Fuel Bill?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-just-posted-005116247.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23 00:51 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.421,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
       "impact": 54.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "laba/guidance",
@@ -144,17 +144,17 @@
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 52.9,
+      "impact": 50.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.0,
-        "kebaruan": 0.48
+        "kebaruan": 0.0
       }
     },
     {
@@ -169,417 +169,442 @@
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 52.8,
+      "impact": 50.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "laba/guidance",
         "bobot_kategori": 0.9,
         "sentimen": 0.0,
-        "kebaruan": 0.46
+        "kebaruan": 0.0
       }
     },
     {
-      "id": "05ed6e7fd868032c",
-      "symbol": "AVGO",
-      "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-      "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9&.tsrc=rss",
+      "id": "2d366348977e6079",
+      "symbol": "CARR",
+      "title": "LeanDNA Customers Carrier Montilla and Radius Aerospace Win 2026 Supply Chain Excellence Awards in Europe and the U.S.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/leandna-customers-carrier-montilla-radius-161800604.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 16:21 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.67,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 47.6,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 62.5
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.67,
-        "kebaruan": 0.88
-      }
-    },
-    {
-      "id": "d88e3fa081f10948",
-      "symbol": "VST",
-      "title": "Vistra Just Gained 14% in a Week on Amazon\u2019s Nuclear Deal. Take Profits, or Buy More?",
-      "url": "https://www.tikr.com/blog/vistra-just-gained-14-in-a-week-on-amazons-nuclear-deal-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261224-7268c45c&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 12:17 UTC",
-      "event_type": "laba/guidance",
-      "event_weight": 0.9,
-      "sentiment": 0.67,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 45.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.27,
-        "composite": 63.8
-      },
-      "heuristik": {
-        "kategori": "laba/guidance",
-        "bobot_kategori": 0.9,
-        "sentimen": 0.67,
-        "kebaruan": 0.49
-      }
-    },
-    {
-      "id": "943dbbda01560688",
-      "symbol": "C",
-      "title": "Could Citigroup Actually Climb 17%? Or Is Jefferies Totally Wrong?",
-      "url": "https://www.tikr.com/blog/could-citigroup-actually-climb-17-or-is-jefferies-totally-wrong?ref=yahoofinance&tlnk=yf-261224-833vrcv3&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 12:55 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.579,
+      "published": "2026-12-16 16:18 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": 0.898,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 43.8,
+      "impact": 49.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.33,
-        "composite": 67.2
+        "vol_ratio": 0.55,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
+        "sentimen": 0.898,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "5241b01e6afca91c",
+      "symbol": "ORCL",
+      "title": "Bad News for Oracle: OpenAI \u201cMust Go Public Next Year,\u201d and It Reportedly Just Missed Its Q4 Target",
+      "url": "https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&tlnk=yf-261228-v2pjhpjq&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 17:06 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.691,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 46.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.579,
-        "kebaruan": 0.5
+        "sentimen": -0.691,
+        "kebaruan": 0.86
       }
     },
     {
-      "id": "6549bddc508d74bb",
+      "id": "e787d48bb25f1c2a",
       "symbol": "ORCL",
-      "title": "Michael Burry: Oracle Did Something That \u201cCould Be Catastrophically Stupid.\u201d Its OpenAI-Heavy Backlog Is the Problem",
-      "url": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3&.tsrc=rss",
+      "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mdb-vs-orcl-stock-better-155800342.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 08:29 UTC",
+      "published": "2026-12-28 15:58 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.402,
+      "sentiment": 0.67,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 43.4,
+      "impact": 46.4,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.42,
+        "composite": 69.0
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.402,
-        "kebaruan": 0.77
+        "sentimen": 0.67,
+        "kebaruan": 0.84
       }
     },
     {
-      "id": "e9095dd616ad91a7",
-      "symbol": "ORCL",
-      "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
-      "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5&.tsrc=rss",
+      "id": "8b0eddc82295a8a2",
+      "symbol": "UBER",
+      "title": "Uber Will Buy \u201c100%+ of Rivian\u2019s 500k Car Capacity\u201d if It Solves Autonomy, per Jason Calacanis. Time to Buy Rivian?",
+      "url": "https://www.tikr.com/blog/uber-will-buy-100-of-rivians-500k-car-capacity-if-it-solves-autonomy-per-jason-calacanis-time-to-buy-rivian?ref=yahoofinance&tlnk=yf-261228-pr9mx5p4&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 12:36 UTC",
+      "published": "2026-12-29 01:13 UTC",
+      "event_type": "merger/akuisisi",
+      "event_weight": 0.95,
+      "sentiment": 0.273,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 45.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.69,
+        "composite": 61.0
+      },
+      "heuristik": {
+        "kategori": "merger/akuisisi",
+        "bobot_kategori": 0.95,
+        "sentimen": 0.273,
+        "kebaruan": 0.97
+      }
+    },
+    {
+      "id": "8a583105adcf1cde",
+      "symbol": "CCL",
+      "title": "Why Carnival Stock Is Falling Today After the US Struck Cuba",
+      "url": "https://www.barchart.com/story/news/9457725/why-carnival-stock-is-falling-today-after-the-us-struck-cuba?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 21:03 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.361,
+      "sentiment": -0.382,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 43.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.382,
+        "kebaruan": 0.91
+      }
+    },
+    {
+      "id": "8fa19f9405b34fcc",
+      "symbol": "CCL",
+      "title": "CCL vs. RCL: Which Cruise Stock Holds Greater Potential for 2027?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ccl-vs-rcl-cruise-stock-161700602.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 16:17 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.361,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
       "impact": 43.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.79,
+        "composite": 66.5
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.361,
-        "kebaruan": 0.83
+        "sentimen": 0.361,
+        "kebaruan": 0.84
       }
     },
     {
-      "id": "d181eea4a5d48ef3",
-      "symbol": "PCG",
-      "title": "Is PG&E (PCG) Below Fair Value After Its Undergrounding Progress?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-pcg-below-fair-160754325.html?.tsrc=rss",
+      "id": "304ef28a75014cdf",
+      "symbol": "IRM",
+      "title": "Iron Mountain (IRM) Raises Its Dividend 15% as Data Center Leasing Picks Up",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iron-mountain-irm-raises-dividend-002759795.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-16 16:07 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.758,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 43.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.47,
-        "composite": 65.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.758,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "d4a1c7300e1ef333",
-      "symbol": "ORCL",
-      "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
-      "url": "https://finance.yahoo.com/technology/articles/oracle-employees-earned-1m-2025-150000040.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 15:00 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.273,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 42.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.273,
-        "kebaruan": 0.86
-      }
-    },
-    {
-      "id": "16eb67a3605f3798",
-      "symbol": "ORCL",
-      "title": "\u201cAn Urgent Moment for AI,\u201d Says Altman. Oracle\u2019s $638 Billion Backlog Is About Half OpenAI, S&P Estimates",
-      "url": "https://www.tikr.com/blog/an-urgent-moment-for-ai-says-altman-oracles-638-billion-backlog-is-about-half-openai-sp-estimates?ref=yahoofinance&tlnk=yf-261225-wj899fc8&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 12:37 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 41.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.202,
-        "kebaruan": 0.83
-      }
-    },
-    {
-      "id": "6737a1e31450d4be",
-      "symbol": "JBL",
-      "title": "Fast-paced Momentum Stock Jabil (JBL) Is Still Trading at a Bargain",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fast-paced-momentum-stock-jabil-125502974.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 12:55 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 40.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.202,
-        "kebaruan": 0.5
-      }
-    },
-    {
-      "id": "3ffd6faf2a51f064",
-      "symbol": "ORCL",
-      "title": "Here is What to Know Beyond Why Oracle Corporation (ORCL) is a Trending Stock",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-oracle-corporation-130003229.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 13:00 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
+      "published": "2026-12-23 00:27 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 39.7,
+      "impact": 43.0,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.6,
+        "composite": 69.5
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
         "sentimen": 0.0,
-        "kebaruan": 0.83
-      }
-    },
-    {
-      "id": "fc7028a9bb77451c",
-      "symbol": "UAL",
-      "title": "United Airlines (UAL) Launches Coastliner A321 And Debuts Premium CRJ450",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-launches-coastliner-211447955.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18 21:14 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.421,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 39.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.421,
         "kebaruan": 0.0
       }
     },
     {
-      "id": "1adfc6f39043b1bb",
-      "symbol": "UAL",
-      "title": "United Airlines brings Starlink, lie-flat seats to key U.S. routes",
-      "url": "https://www.thestreet.com/investing/stocks/ual-united-airlines-launching-coastliner-a321-lie-flat-seats-starlink-wi-fi-upgraded-amenities?.tsrc=rss",
+      "id": "71194d0be9b10c06",
+      "symbol": "BKNG",
+      "title": "Alibaba Group vs. Booking Holdings: Which Company Is Seeing the Better Revenue Trend?",
+      "url": "https://www.fool.com/coverage/charts/2026/12/26/alibaba-group-vs-booking-holdings-which-company-is-seeing-the-better-revenue-trend/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-18 23:33 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.421,
-      "relevansi": "dipantau",
+      "published": "2026-12-26 18:20 UTC",
+      "event_type": "laba/guidance",
+      "event_weight": 0.9,
+      "sentiment": 0.44,
+      "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 39.7,
+      "impact": 41.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
+        "vol_ratio": 0.55,
+        "composite": 58.8
       },
       "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.421,
-        "kebaruan": 0.0
+        "kategori": "laba/guidance",
+        "bobot_kategori": 0.9,
+        "sentimen": 0.44,
+        "kebaruan": 0.21
       }
     },
     {
-      "id": "02c7a6406d99459f",
-      "symbol": "COF",
-      "title": "Jim Cramer Says He May Have to Buy Capital One After Its Discover Deal Adds 24 Million Cardholders",
-      "url": "https://247wallst.com/investing/2026/12/23/jim-cramer-says-he-may-have-to-buy-capital-one-after-its-discover-deal-adds-24-million-cardholders/?.tsrc=rss",
+      "id": "59ef767d89f28a5c",
+      "symbol": "UBER",
+      "title": "Waymo\u2019s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?",
+      "url": "https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-24 00:07 UTC",
+      "published": "2026-12-28 15:38 UTC",
       "event_type": "merger/akuisisi",
       "event_weight": 0.95,
       "sentiment": 0.0,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 39.4,
+      "impact": 41.9,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 61.6
+        "vol_ratio": 0.69,
+        "composite": 61.0
       },
       "heuristik": {
         "kategori": "merger/akuisisi",
         "bobot_kategori": 0.95,
         "sentimen": 0.0,
-        "kebaruan": 0.32
+        "kebaruan": 0.84
       }
     },
     {
-      "id": "5747dfb5675046fa",
-      "symbol": "JBL",
-      "title": "Should Jabil (JBL) Investors Back Lower Special Meeting Thresholds?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-investors-back-lower-121002367.html?.tsrc=rss",
+      "id": "6231e7a41109a859",
+      "symbol": "IRM",
+      "title": "Iron Mountain Sees Billion-Dollar Growth in Data Centers and IT Asset Services",
+      "url": "https://www.marketbeat.com/instant-alerts/event-iron-mountain-sees-billion-dollar-growth-in-data-centers-and-it-asset-services-2026-11-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-24 12:10 UTC",
+      "published": "2026-11-18 04:12 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.128,
+      "sentiment": 0.625,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 39.2,
+      "impact": 41.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
+        "vol_ratio": 0.6,
+        "composite": 69.5
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.128,
-        "kebaruan": 0.49
-      }
-    },
-    {
-      "id": "1d1c7573f1d207e3",
-      "symbol": "UAL",
-      "title": "United Airlines (UAL) Suffers a Larger Drop Than the General Market: Key Insights",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-suffers-larger-221505222.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22 22:15 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.34,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 38.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.34,
+        "sentimen": 0.625,
         "kebaruan": 0.0
       }
     },
     {
-      "id": "048a169e31daecc6",
-      "symbol": "ORCL",
-      "title": "Will Oracle Stock Recover After Losing Half Its Value?",
-      "url": "https://www.trefis.com/stock/orcl/articles/638423/will-oracle-stock-recover-after-losing-half-its-value/2026-12-24?.tsrc=rss",
+      "id": "3ca91e8213022fca",
+      "symbol": "CARR",
+      "title": "Structurally \u201cUnder-Air-Conditioned\u201d World Supports Multi-Year Growth Runway for Carrier Global (CARR)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/structurally-under-air-conditioned-world-143447204.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-24 18:05 UTC",
+      "published": "2026-12-14 14:34 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": -0.052,
+      "sentiment": 0.625,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 38.9,
+      "impact": 41.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.55,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": -0.052,
-        "kebaruan": 0.57
+        "sentimen": 0.625,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "3045e6aa24e00dbe",
+      "symbol": "CCL",
+      "title": "Carnival (CCL) Sets Up 2027 Leadership Handover As Christine Duffy Plans Retirement",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-ccl-sets-2027-leadership-030850587.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29 03:08 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.99
+      }
+    },
+    {
+      "id": "36385458140ebad8",
+      "symbol": "IRM",
+      "title": "Iron Mountain (IRM) Stock May Trade At A 39% Discount To Cash Flow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iron-mountain-irm-stock-may-010545086.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29 01:05 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.3,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.6,
+        "composite": 69.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.97
+      }
+    },
+    {
+      "id": "ab7d9936ec30ba6c",
+      "symbol": "ORCL",
+      "title": "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 20:38 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 40.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.9
+      }
+    },
+    {
+      "id": "c11c10303aabde35",
+      "symbol": "CCL",
+      "title": "Carnival Has Nearly Two-Thirds of 2027 Booked as Its Stock Falls 3.2%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-nearly-two-thirds-2027-132217864.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 13:22 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 39.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.8
+      }
+    },
+    {
+      "id": "7dd25d01e37bc66f",
+      "symbol": "ORCL",
+      "title": "Oracle Stock Shows Where An AI Bubble Would Burst",
+      "url": "https://www.trefis.com/stock/orcl/articles/638945/oracle-stock-shows-where-an-ai-bubble-would-burst/2026-12-28?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 13:40 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 39.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.81
+      }
+    },
+    {
+      "id": "c3f263f5bfccec39",
+      "symbol": "CCL",
+      "title": "Is Carnival Stock a Buy Before 2027?",
+      "url": "https://www.fool.com/investing/2026/12/28/is-carnival-stock-a-buy-before-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 11:07 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 39.4,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.77
       }
     },
     {
@@ -597,8 +622,8 @@
       "impact": 38.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.28,
-        "composite": 65.1
+        "vol_ratio": 0.66,
+        "composite": 64.1
       },
       "heuristik": {
         "kategori": "regulasi/hukum",
@@ -608,28 +633,203 @@
       }
     },
     {
-      "id": "f6475c33cc60ec67",
-      "symbol": "ORCL",
-      "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html?.tsrc=rss",
+      "id": "6737a1e31450d4be",
+      "symbol": "JBL",
+      "title": "Fast-paced Momentum Stock Jabil (JBL) Is Still Trading at a Bargain",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fast-paced-momentum-stock-jabil-125502974.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-24 19:17 UTC",
+      "published": "2026-12-24 12:55 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.202,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 37.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.41,
+        "composite": 67.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.202,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "5747dfb5675046fa",
+      "symbol": "JBL",
+      "title": "Should Jabil (JBL) Investors Back Lower Special Meeting Thresholds?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-investors-back-lower-121002367.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24 12:10 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.128,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 36.8,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.41,
+        "composite": 67.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.128,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "d2283ea885550824",
+      "symbol": "CARR",
+      "title": "Carrier Launches WeatherMaker by Carrier, Further Expanding Its Residential HVAC Product Portfolio",
+      "url": "https://finance.yahoo.com/technology/articles/carrier-launches-weathermaker-carrier-further-150000396.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07 15:00 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 38.4,
+      "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.55,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.0,
-        "kebaruan": 0.59
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "9f98bf83d6ab7a9b",
+      "symbol": "CARR",
+      "title": "Carrier Named 2026 Asia Pacific Data Centre Cooling Company of the Year by Frost & Sullivan",
+      "url": "https://finance.yahoo.com/technology/articles/carrier-named-2026-asia-pacific-210000219.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09 21:00 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 35.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.55,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "e4327fcfecca1f1c",
+      "symbol": "CARR",
+      "title": "Did WeatherMaker Launch Just Shift Carrier's (CARR) Investment Narrative?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/did-weathermaker-launch-just-shift-211158898.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12 21:11 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 35.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.55,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "d402bc5ebbac2fd0",
+      "symbol": "IRM",
+      "title": "Iron Mountain Partners With Impulse to Drive Kuwait's Digital Shift",
+      "url": "https://finance.yahoo.com/technology/articles/iron-mountain-partners-impulse-drive-145100454.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02 14:51 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 35.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.6,
+        "composite": 69.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "9009b9f1f3413ae4",
+      "symbol": "IRM",
+      "title": "Iron Mountain Stock: Is IRM Outperforming the Real Estate Sector?",
+      "url": "https://www.barchart.com/story/news/9306024/iron-mountain-stock-is-irm-outperforming-the-real-estate-sector?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 10:44 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 35.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.6,
+        "composite": 69.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "ea3cdb565df9c391",
+      "symbol": "IRM",
+      "title": "Iron Mountain Stock: Is Wall Street Bullish or Bearish?",
+      "url": "https://www.barchart.com/story/news/8891833/iron-mountain-stock-is-wall-street-bullish-or-bearish?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-18 10:05 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau",
+      "judul_menyebut_emiten": true,
+      "impact": 35.5,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.6,
+        "composite": 69.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
       }
     },
     {
@@ -644,17 +844,17 @@
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 38.2,
+      "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.0,
-        "kebaruan": 0.54
+        "kebaruan": 0.0
       }
     },
     {
@@ -669,161 +869,11 @@
       "sentiment": 0.0,
       "relevansi": "dipantau",
       "judul_menyebut_emiten": true,
-      "impact": 38.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.17,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.54
-      }
-    },
-    {
-      "id": "cb2b2030495ea083",
-      "symbol": "BAC",
-      "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
-      "url": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 22:30 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.421,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 38.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.31,
-        "composite": 61.4
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.421,
-        "kebaruan": 0.97
-      }
-    },
-    {
-      "id": "5a57eb720f680f9d",
-      "symbol": "UAL",
-      "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-buy-2027-201927369.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18 20:19 UTC",
-      "event_type": "merger/akuisisi",
-      "event_weight": 0.95,
-      "sentiment": 0.0,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 37.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "merger/akuisisi",
-        "bobot_kategori": 0.95,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "1d997afca541b1bb",
-      "symbol": "PCG",
-      "title": "Is Half-Price PCG Stock A Real Bargain?",
-      "url": "https://www.trefis.com/stock/pcg/articles/637480/is-half-price-pcg-stock-a-real-bargain/2026-12-22?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22 14:30 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.202,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 37.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.47,
-        "composite": 65.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.202,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "d4bd2e1befc7368c",
-      "symbol": "BAC",
-      "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
-      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-cohen-steers?ref=yahoofinancedividend&tlnk=yf-261224-63gg5hw9&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 17:06 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.44,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 36.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.31,
-        "composite": 61.4
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.44,
-        "kebaruan": 0.56
-      }
-    },
-    {
-      "id": "92b59ca1a8585479",
-      "symbol": "PEG",
-      "title": "How Many Shares of Ameren, Duke Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?",
-      "url": "https://www.tikr.com/blog/how-many-shares-of-ameren-duke-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-7f476vh6&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 10:50 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.44,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 35.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.45,
-        "composite": 56.9
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.44,
-        "kebaruan": 0.47
-      }
-    },
-    {
-      "id": "eaf6ead88e1a6b96",
-      "symbol": "PCG",
-      "title": "How Has PG&E (PCG) Stock's Story Changed?",
-      "url": "https://www.trefis.com/stock/pcg/articles/636338/how-has-pg-e-pcg-stock-s-story-changed/2026-12-18?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18 12:21 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
       "impact": 35.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.47,
-        "composite": 65.9
+        "vol_ratio": 0.41,
+        "composite": 67.1
       },
       "heuristik": {
         "kategori": "umum",
@@ -833,378 +883,178 @@
       }
     },
     {
-      "id": "8c8e7a0146a2c4db",
-      "symbol": "PCG",
-      "title": "Is PG&E (PCG) Undervalued After Completing 400 Miles Of Underground Power Lines?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-pcg-undervalued-completing-171234784.html?.tsrc=rss",
+      "id": "5deac22d35de5db3",
+      "symbol": "BKNG",
+      "title": "Booking Holdings Stock Has Been Flat - But Value Investors Love It - Here's Why",
+      "url": "https://www.barchart.com/story/news/9453092/booking-holdings-stock-has-been-flat-but-value-investors-love-it-here-s-why?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-16 17:12 UTC",
+      "published": "2026-12-28 14:00 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 35.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.47,
-        "composite": 65.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "2d366348977e6079",
-      "symbol": "CARR",
-      "title": "LeanDNA Customers Carrier Montilla and Radius Aerospace Win 2026 Supply Chain Excellence Awards in Europe and the U.S.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/leandna-customers-carrier-montilla-radius-161800604.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16 16:18 UTC",
-      "event_type": "suplai/operasional",
-      "event_weight": 0.5,
-      "sentiment": 0.898,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 35.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 64.3
-      },
-      "heuristik": {
-        "kategori": "suplai/operasional",
-        "bobot_kategori": 0.5,
-        "sentimen": 0.898,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "10a4f31d5d04cc3d",
-      "symbol": "UAL",
-      "title": "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ual-debuts-coastliner-aircraft-elevate-153700253.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22 15:37 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 35.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.37,
-        "composite": 69.1
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "2443a5b32e01cbbe",
-      "symbol": "PCG",
-      "title": "Undergrounding Record Could Be A Game Changer For PG&E (PCG)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/undergrounding-record-could-game-changer-080917395.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16 08:09 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.0,
-      "relevansi": "dipantau",
-      "judul_menyebut_emiten": true,
-      "impact": 35.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.47,
-        "composite": 65.9
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.0,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "26c582d6c4d9e92e",
-      "symbol": "BAC",
-      "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 05:14 UTC",
-      "event_type": "makro/suku bunga",
-      "event_weight": 0.55,
-      "sentiment": -0.296,
+      "sentiment": 0.872,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
       "impact": 34.3,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.31,
-        "composite": 61.4
-      },
-      "heuristik": {
-        "kategori": "makro/suku bunga",
-        "bobot_kategori": 0.55,
-        "sentimen": -0.296,
-        "kebaruan": 0.73
-      }
-    },
-    {
-      "id": "5ad9af5dc2596367",
-      "symbol": "PEG",
-      "title": "How Many Shares of Southern Company, WEC Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?",
-      "url": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261223-j43mm62m&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23 14:37 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.44,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 34.3,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.45,
-        "composite": 56.9
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.44,
-        "kebaruan": 0.19
-      }
-    },
-    {
-      "id": "f5b37269cd8f0438",
-      "symbol": "PEG",
-      "title": "How Many Shares of Public Service Enterprise, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
-      "url": "https://www.tikr.com/blog/how-many-shares-of-public-service-enterprise-aep-or-nextera-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261222-w27mqwwc&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22 21:50 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.44,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 33.4,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.45,
-        "composite": 56.9
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.44,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "649b26e3aab84cf9",
-      "symbol": "C",
-      "title": "Citi resets S&P 500 price target ahead of 2027",
-      "url": "https://www.thestreet.com/investing/citi-resets-sp-500-price-target-ahead-of-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 18:07 UTC",
-      "event_type": "rating analis",
-      "event_weight": 0.65,
-      "sentiment": 0.0,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 33.1,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.33,
-        "composite": 67.2
-      },
-      "heuristik": {
-        "kategori": "rating analis",
-        "bobot_kategori": 0.65,
-        "sentimen": 0.0,
-        "kebaruan": 0.57
-      }
-    },
-    {
-      "id": "45fecbc5d1409487",
-      "symbol": "VST",
-      "title": "PJM\u2019s CEO Warns of a \u201cLegitimate Reliability Threat\u201d and Possible Outages in 2027. That\u2019s Pricing Power for Constellation and Vistra",
-      "url": "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra?ref=yahoofinance&tlnk=yf-261224-4hjw436f&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 16:50 UTC",
-      "event_type": "manajemen",
-      "event_weight": 0.6,
-      "sentiment": -0.103,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 32.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.27,
-        "composite": 63.8
-      },
-      "heuristik": {
-        "kategori": "manajemen",
-        "bobot_kategori": 0.6,
-        "sentimen": -0.103,
-        "kebaruan": 0.55
-      }
-    },
-    {
-      "id": "46db16f96b336f8e",
-      "symbol": "VLTO",
-      "title": "Veralto Announces Increase in Quarterly Dividend",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/veralto-announces-increase-quarterly-dividend-130000028.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16 13:00 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.318,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 32.2,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.38,
-        "composite": 59.2
-      },
-      "heuristik": {
-        "kategori": "aksi korporasi",
-        "bobot_kategori": 0.6,
-        "sentimen": 0.318,
-        "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "c6b4067da68bdc8f",
-      "symbol": "NRG",
-      "title": "NRG Energy, Inc. (NRG) is Attracting Investor Attention: Here is What You Should Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nrg-energy-inc-nrg-attracting-130002024.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25 13:00 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.637,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 32.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 56.1
+        "vol_ratio": 0.55,
+        "composite": 58.8
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.637,
+        "sentimen": 0.872,
+        "kebaruan": 0.81
+      }
+    },
+    {
+      "id": "8740309b40c7e957",
+      "symbol": "IRM",
+      "title": "How a Roth IRA Could Save Investors Over $3,800 a Year in Taxes on These 2 REIT Dividends",
+      "url": "https://247wallst.com/investing/2026/12/18/how-a-roth-ira-could-save-investors-over-3800-a-year-in-taxes-on-these-2-reit-dividends/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18 16:17 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.494,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 33.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.6,
+        "composite": 69.5
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.494,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "c7a702f070cf649b",
+      "symbol": "CSCO",
+      "title": "Being the Bridge: Celebrating Cisco's Community Impact Champions",
+      "url": "https://finance.yahoo.com/technology/articles/being-bridge-celebrating-ciscos-community-153000630.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 15:30 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.796,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 33.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.77,
+        "composite": 65.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.796,
         "kebaruan": 0.83
       }
     },
     {
-      "id": "5a42732a50a520c9",
-      "symbol": "AVGO",
-      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-      "url": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/?.tsrc=rss",
+      "id": "18899f5e6dc35d9d",
+      "symbol": "MCD",
+      "title": "McDonald's 50-year dividend streak comes with a small catch",
+      "url": "https://www.thestreet.com/investing/stocks/mcdonalds-50-year-dividend-streak-comes-with-small-payouts-at-beginning?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 13:49 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.625,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 32.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 62.5
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.625,
-        "kebaruan": 0.85
-      }
-    },
-    {
-      "id": "cbcb2429c3a5bc47",
-      "symbol": "CSCO",
-      "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-      "url": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 17:47 UTC",
+      "published": "2026-12-28 21:33 UTC",
       "event_type": "aksi korporasi",
       "event_weight": 0.6,
       "sentiment": 0.0,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 31.8,
+      "impact": 33.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.3,
-        "composite": 63.0
+        "vol_ratio": 0.54,
+        "composite": 65.1
       },
       "heuristik": {
         "kategori": "aksi korporasi",
         "bobot_kategori": 0.6,
         "sentimen": 0.0,
-        "kebaruan": 0.57
+        "kebaruan": 0.92
       }
     },
     {
-      "id": "bfcd22d468e48a4f",
-      "symbol": "NRG",
-      "title": "NRG Energy (NRG) Plans a 2027 Dividend Hike. What Would a 2016 Buyer Earn?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nrg-energy-nrg-plans-2027-002710275.html?.tsrc=rss",
+      "id": "2df390ced8043257",
+      "symbol": "CCL",
+      "title": "Cruise Stocks Fell After The Cuba Strike. Should You Sell Royal Caribbean At $300?",
+      "url": "https://www.trefis.com/stock/rcl/articles/639215/cruise-stocks-fell-after-the-cuba-strike-should-you-sell-royal-caribbean-at-300/2026-12-28?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-23 00:27 UTC",
-      "event_type": "aksi korporasi",
-      "event_weight": 0.6,
-      "sentiment": 0.273,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 31.7,
+      "published": "2026-12-28 17:50 UTC",
+      "event_type": "suplai/operasional",
+      "event_weight": 0.5,
+      "sentiment": -0.128,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 32.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 56.1
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "suplai/operasional",
+        "bobot_kategori": 0.5,
+        "sentimen": -0.128,
+        "kebaruan": 0.87
+      }
+    },
+    {
+      "id": "b281e07b1f434f1c",
+      "symbol": "EXR",
+      "title": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "url": "https://www.tikr.com/blog/an-850000-portfolio-in-extra-space-storage-pnc-and-american-homes-4-rent-pays-34739-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261216-68qq99h3&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16 23:21 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": -0.296,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 32.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.54,
+        "composite": 61.1
       },
       "heuristik": {
         "kategori": "aksi korporasi",
         "bobot_kategori": 0.6,
-        "sentimen": 0.273,
+        "sentimen": -0.296,
         "kebaruan": 0.0
       }
     },
     {
-      "id": "6dfd60ca17b05bcf",
-      "symbol": "ORCL",
-      "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
-      "url": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222?.tsrc=rss",
+      "id": "fb1c2ba66b3a0c39",
+      "symbol": "MCD",
+      "title": "Kraft Heinz vs. McDonald's: Which Iconic Consumer Food Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-mcdonald-s-which-iconic-consumer-food-stock-is-a-better-buy-for-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 12:13 UTC",
+      "published": "2026-12-28 22:20 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.527,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 30.9,
+      "sentiment": 0.44,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 30.5,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 68.1
+        "vol_ratio": 0.54,
+        "composite": 65.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.527,
-        "kebaruan": 0.82
+        "sentimen": 0.44,
+        "kebaruan": 0.93
       }
     },
     {
@@ -1233,153 +1083,278 @@
       }
     },
     {
-      "id": "eca390b59204b3b1",
-      "symbol": "AVGO",
-      "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html?.tsrc=rss",
+      "id": "fbfba33ecf035789",
+      "symbol": "FICO",
+      "title": "Fair Isaac Stock Sank As Its Cash Kept Growing",
+      "url": "https://www.trefis.com/stock/fico/articles/638949/fair-isaac-stock-sank-as-its-cash-kept-growing/2026-12-28?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 22:07 UTC",
+      "published": "2026-12-28 13:45 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.382,
+      "sentiment": 0.459,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
       "impact": 30.1,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 62.5
+        "vol_ratio": 0.66,
+        "composite": 64.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.459,
+        "kebaruan": 0.81
+      }
+    },
+    {
+      "id": "7d728be451f6cdc1",
+      "symbol": "CCI",
+      "title": "Crown Castle Pays $23,500 a Year on $500,000 and a Roth IRA Could Help You Keep It All",
+      "url": "https://247wallst.com/investing/2026/12/28/crown-castle-pays-23500-a-year-on-500000-and-a-roth-ira-could-help-you-keep-it-all/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 15:47 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.402,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 29.7,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.58,
+        "composite": 59.6
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.402,
+        "kebaruan": 0.84
+      }
+    },
+    {
+      "id": "4c14dcd1f76880f2",
+      "symbol": "CSCO",
+      "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 16:40 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.382,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 29.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.77,
+        "composite": 65.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.382,
-        "kebaruan": 0.96
+        "kebaruan": 0.85
       }
     },
     {
-      "id": "518f0ee138a54bc9",
-      "symbol": "C",
-      "title": "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
-      "url": "https://www.tikr.com/blog/could-anthropic-actually-climb-21-or-is-citi-totally-wrong?ref=yahoofinance&tlnk=yf-261224-jpr8rphw&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 12:56 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.579,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 29.8,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.33,
-        "composite": 67.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.579,
-        "kebaruan": 0.5
-      }
-    },
-    {
-      "id": "1c8e26d317acaeff",
-      "symbol": "C",
-      "title": "Citi\u2019s Top US Interactive Media & Entertainment Stock Picks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-us-interactive-media-121926701.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 12:19 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.557,
-      "relevansi": "dipantau?",
-      "judul_menyebut_emiten": false,
-      "impact": 29.5,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.33,
-        "composite": 67.2
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.557,
-        "kebaruan": 0.49
-      }
-    },
-    {
-      "id": "837ae4966f671f7f",
-      "symbol": "VST",
-      "title": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
-      "url": "https://www.tikr.com/blog/oklo-is-up-10-in-a-week-while-vistra-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261224-pwqvjgp6&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 17:36 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.44,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 28.7,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.27,
-        "composite": 63.8
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.44,
-        "kebaruan": 0.56
-      }
-    },
-    {
-      "id": "ee8131a598e21d6e",
-      "symbol": "COF",
-      "title": "Capital One\u2019s Discover Deal Is Paying Off, So Why Is the Stock Struggling?",
-      "url": "https://www.marketbeat.com/articles/capital-ones-discover-deal-is-paying-off-so-why-is-the-stock-struggling/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24 14:55 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.421,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 28.3,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 61.6
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.421,
-        "kebaruan": 0.53
-      }
-    },
-    {
-      "id": "3ca91e8213022fca",
+      "id": "228b37913a98a620",
       "symbol": "CARR",
-      "title": "Structurally \u201cUnder-Air-Conditioned\u201d World Supports Multi-Year Growth Runway for Carrier Global (CARR)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/structurally-under-air-conditioned-world-143447204.html?.tsrc=rss",
+      "title": "Opinion: Trane Is \u201cthe Best House on a Really Nice Street.\u201d The Neighbors Mean Its Premium Isn\u2019t Guaranteed",
+      "url": "https://www.tikr.com/blog/opinion-trane-is-the-best-house-on-a-really-nice-street-the-neighbors-mean-its-premium-isnt-guaranteed?ref=yahoofinance&tlnk=yf-261221-m925rpp8&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-14 14:34 UTC",
+      "published": "2026-12-21 17:37 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.625,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 27.7,
+      "sentiment": 0.807,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 29.6,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.29,
-        "composite": 64.3
+        "vol_ratio": 0.55,
+        "composite": 68.9
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.625,
+        "sentimen": 0.807,
         "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "6f218f679b11cbce",
+      "symbol": "CARR",
+      "title": "A $1.6 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "url": "https://www.tikr.com/blog/a-1-6-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261223-mmcc5mj6&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23 12:51 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 29.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.55,
+        "composite": 68.9
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "2ff431995c7a2a97",
+      "symbol": "INVH",
+      "title": "Invitation Homes Announces Cash Dividend",
+      "url": "https://finance.yahoo.com/real-estate/articles/invitation-homes-announces-cash-dividend-114500375.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11 11:45 UTC",
+      "event_type": "aksi korporasi",
+      "event_weight": 0.6,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 29.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.45,
+        "composite": 60.5
+      },
+      "heuristik": {
+        "kategori": "aksi korporasi",
+        "bobot_kategori": 0.6,
+        "sentimen": 0.0,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "2f7e5b5bb335e096",
+      "symbol": "EXR",
+      "title": "APLE vs. EXR: Which Stock Is the Better Value Option?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/aple-vs-exr-stock-better-154002770.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23 15:40 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.649,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 28.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.54,
+        "composite": 61.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.649,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "f0de2fff1dfb731e",
+      "symbol": "LDOS",
+      "title": "Can Undersea Testing Systems Contract Support Leidos' Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/undersea-testing-systems-contract-support-140100877.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17 14:01 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.649,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 28.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.36,
+        "composite": 62.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.649,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "fc4967c184ba0698",
+      "symbol": "CSCO",
+      "title": "Top Analyst Reports for Apple, Visa & Cisco",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 20:25 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.202,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 28.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.77,
+        "composite": 65.1
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.202,
+        "kebaruan": 0.9
+      }
+    },
+    {
+      "id": "5ebab723383793d7",
+      "symbol": "FFIV",
+      "title": "XYZ vs. FFIV: Which Stock Is the Better Value Option?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xyz-vs-ffiv-stock-better-154005281.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24 15:40 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.649,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 28.0,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.3,
+        "composite": 60.7
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.649,
+        "kebaruan": 0.0
+      }
+    },
+    {
+      "id": "dc83e8f23c5a0449",
+      "symbol": "ORCL",
+      "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
+      "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 20:50 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": -0.153,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 27.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": -0.153,
+        "kebaruan": 0.91
       }
     },
     {
@@ -1397,39 +1372,14 @@
       "impact": 27.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.27,
-        "composite": 64.1
+        "vol_ratio": 0.54,
+        "composite": 64.5
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
         "sentimen": 0.572,
         "kebaruan": 0.0
-      }
-    },
-    {
-      "id": "361ac8a4fc003a2e",
-      "symbol": "COF",
-      "title": "Carvana Is the Real Loser in Capital One\u2019s $993 Million Cars.com Deal",
-      "url": "https://www.tikr.com/blog/capital-one-cars-com-deal-carvana-stock?ref=yahoofinance&tlnk=yf-261223-6h9vg4jh&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23 02:55 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": -0.527,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 26.9,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.25,
-        "composite": 61.6
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": -0.527,
-        "kebaruan": 0.03
       }
     },
     {
@@ -1447,8 +1397,8 @@
       "impact": 26.8,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.27,
-        "composite": 64.1
+        "vol_ratio": 0.54,
+        "composite": 64.5
       },
       "heuristik": {
         "kategori": "umum",
@@ -1472,8 +1422,8 @@
       "impact": 26.7,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.28,
-        "composite": 65.1
+        "vol_ratio": 0.66,
+        "composite": 64.1
       },
       "heuristik": {
         "kategori": "umum",
@@ -1483,53 +1433,103 @@
       }
     },
     {
-      "id": "a43777b5fafbbfbd",
-      "symbol": "CSCO",
-      "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html?.tsrc=rss",
+      "id": "2f4b92a87be1e06e",
+      "symbol": "MCD",
+      "title": "What Does It Take For McDonald's Stock To Rise?",
+      "url": "https://www.trefis.com/stock/mcd/articles/639065/what-could-lift-mcdonald-s-stock-from-here-2/2026-12-28?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25 18:06 UTC",
+      "published": "2026-12-28 22:30 UTC",
       "event_type": "umum",
       "event_weight": 0.3,
-      "sentiment": 0.026,
+      "sentiment": 0.0,
       "relevansi": "sesektor",
       "judul_menyebut_emiten": true,
-      "impact": 26.3,
+      "impact": 26.2,
       "terukur": {
         "event_aktif": false,
-        "vol_ratio": 0.3,
-        "composite": 63.0
-      },
-      "heuristik": {
-        "kategori": "umum",
-        "bobot_kategori": 0.3,
-        "sentimen": 0.026,
-        "kebaruan": 0.9
-      }
-    },
-    {
-      "id": "0a446bd285a0d075",
-      "symbol": "FICO",
-      "title": "Mortgage Scoring Policy Shift Weighed on Fair Isaac Corp. (FICO)",
-      "url": "https://finance.yahoo.com/real-estate/articles/mortgage-scoring-policy-shift-weighed-191443583.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23 19:14 UTC",
-      "event_type": "umum",
-      "event_weight": 0.3,
-      "sentiment": 0.318,
-      "relevansi": "sesektor",
-      "judul_menyebut_emiten": true,
-      "impact": 26.0,
-      "terukur": {
-        "event_aktif": false,
-        "vol_ratio": 0.28,
+        "vol_ratio": 0.54,
         "composite": 65.1
       },
       "heuristik": {
         "kategori": "umum",
         "bobot_kategori": 0.3,
-        "sentimen": 0.318,
-        "kebaruan": 0.25
+        "sentimen": 0.0,
+        "kebaruan": 0.93
+      }
+    },
+    {
+      "id": "903775a4b40e99f8",
+      "symbol": "BKNG",
+      "title": "Is Booking Stock About To Rebound Again?",
+      "url": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 21:17 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "sesektor",
+      "judul_menyebut_emiten": true,
+      "impact": 26.1,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.55,
+        "composite": 58.8
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.91
+      }
+    },
+    {
+      "id": "e819d49fe984b00e",
+      "symbol": "CCL",
+      "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 18:50 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 25.9,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.79,
+        "composite": 66.5
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.88
+      }
+    },
+    {
+      "id": "df62497a1fde5b25",
+      "symbol": "ORCL",
+      "title": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
+      "url": "https://finance.yahoo.com/technology/ai/articles/digital-infrastructure-world-open-compute-151000325.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28 15:10 UTC",
+      "event_type": "umum",
+      "event_weight": 0.3,
+      "sentiment": 0.0,
+      "relevansi": "dipantau?",
+      "judul_menyebut_emiten": false,
+      "impact": 25.6,
+      "terukur": {
+        "event_aktif": false,
+        "vol_ratio": 0.42,
+        "composite": 69.0
+      },
+      "heuristik": {
+        "kategori": "umum",
+        "bobot_kategori": 0.3,
+        "sentimen": 0.0,
+        "kebaruan": 0.83
       }
     }
   ]
